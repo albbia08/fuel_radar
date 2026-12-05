@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T17:24:26.760401+00:00",
+  "aggiornato": "2026-12-05T17:29:40.400930+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -63,22 +63,6 @@
         "Gasolio_self": 2.129
       },
       "dist": 13.57
-    },
-    {
-      "id": 7281,
-      "bandiera": "Q8",
-      "nome": "MANSUE' - STRADA PROV PER ODERZO",
-      "indirizzo": "S.DA PROVINCIALE PER ODERZO SN 31040",
-      "comune": "MANSUÃ",
-      "prov": "TV",
-      "lat": 45.813193,
-      "lon": 12.526066,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.129,
-        "GPL_serv": 0.869
-      },
-      "dist": 13.93
     },
     {
       "id": 6492,
@@ -262,34 +246,14 @@
       "lat": 45.819095,
       "lon": 12.201705,
       "prezzi": {
-        "Benzina_serv": 1.979,
-        "Benzina_self": 1.879,
+        "Benzina_serv": 1.969,
+        "Benzina_self": 1.869,
         "Gasolio_serv": 2.239,
         "Gasolio_self": 2.139,
         "HVO_serv": 2.109,
         "HVO_self": 2.109
       },
       "dist": 11.8
-    },
-    {
-      "id": 31525,
-      "bandiera": "Vega",
-      "nome": "VEGA NERVESA DELLA BATTAGLIA",
-      "indirizzo": "S.S. 13 VIA DELLA VITTORIA 5/A 31040",
-      "comune": "NERVESA DELLA BATTAGLIA",
-      "prov": "TV",
-      "lat": 45.809271,
-      "lon": 12.249689,
-      "prezzi": {
-        "Benzina_serv": 1.969,
-        "Benzina_self": 1.869,
-        "Gasolio_serv": 2.239,
-        "Gasolio_self": 2.139,
-        "GPL_serv": 0.859,
-        "DieselMax_serv": 2.309,
-        "DieselMax_self": 2.209
-      },
-      "dist": 8.58
     },
     {
       "id": 34265,
@@ -326,6 +290,26 @@
       "dist": 10.45
     },
     {
+      "id": 63501,
+      "bandiera": "Sia fuel",
+      "nome": "SIA FUEL PORTOBUFFOLE'",
+      "indirizzo": "VIA PONTE MARON 1 31040",
+      "comune": "PORTOBUFFOLÃ",
+      "prov": "TV",
+      "lat": 45.860696,
+      "lon": 12.547277,
+      "prezzi": {
+        "Benzina_serv": 1.975,
+        "Benzina_self": 1.855,
+        "Gasolio_serv": 2.265,
+        "Gasolio_self": 2.145,
+        "GPL_serv": 0.859,
+        "HVO_serv": 2.265,
+        "HVO_self": 2.145
+      },
+      "dist": 15.38
+    },
+    {
       "id": 36186,
       "bandiera": "GNP",
       "nome": "GNP PONTE DI PIAVE",
@@ -335,7 +319,7 @@
       "lat": 45.712734,
       "lon": 12.464432,
       "prezzi": {
-        "Benzina_self": 1.877,
+        "Benzina_self": 1.867,
         "Gasolio_self": 2.147
       },
       "dist": 16.76
@@ -524,6 +508,26 @@
         "Gasolio_self": 2.149
       },
       "dist": 13.83
+    },
+    {
+      "id": 31525,
+      "bandiera": "Vega",
+      "nome": "VEGA NERVESA DELLA BATTAGLIA",
+      "indirizzo": "S.S. 13 VIA DELLA VITTORIA 5/A 31040",
+      "comune": "NERVESA DELLA BATTAGLIA",
+      "prov": "TV",
+      "lat": 45.809271,
+      "lon": 12.249689,
+      "prezzi": {
+        "Benzina_serv": 1.969,
+        "Benzina_self": 1.869,
+        "Gasolio_serv": 2.249,
+        "Gasolio_self": 2.149,
+        "GPL_serv": 0.859,
+        "DieselMax_serv": 2.319,
+        "DieselMax_self": 2.219
+      },
+      "dist": 8.58
     },
     {
       "id": 42368,
@@ -755,6 +759,23 @@
       "dist": 17.29
     },
     {
+      "id": 58636,
+      "bandiera": "Loro",
+      "nome": "LORO F.LLI SPA - CODOGNE'",
+      "indirizzo": "ROMA 165 31013",
+      "comune": "CODOGNÃ",
+      "prov": "TV",
+      "lat": 45.866125,
+      "lon": 12.443334,
+      "prezzi": {
+        "Benzina_serv": 1.859,
+        "Benzina_self": 1.859,
+        "Gasolio_serv": 2.159,
+        "Gasolio_self": 2.159
+      },
+      "dist": 7.7
+    },
+    {
       "id": 12464,
       "bandiera": "Esso",
       "nome": "M.C. S.a.s.",
@@ -771,6 +792,23 @@
       "dist": 5.62
     },
     {
+      "id": 4115,
+      "bandiera": "Trivengas",
+      "nome": "Trivengas",
+      "indirizzo": "VIA RUI STORT 8 31010",
+      "comune": "FARRA DI SOLIGO",
+      "prov": "TV",
+      "lat": 45.900524,
+      "lon": 12.111063,
+      "prezzi": {
+        "Benzina_serv": 1.879,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.159,
+        "Gasolio_self": 2.159
+      },
+      "dist": 19.7
+    },
+    {
       "id": 31530,
       "bandiera": "Vega",
       "nome": "VEGA GORGO AL MONTICANO",
@@ -785,6 +823,22 @@
         "DieselMax_self": 2.229
       },
       "dist": 18.3
+    },
+    {
+      "id": 7281,
+      "bandiera": "Q8",
+      "nome": "MANSUE' - STRADA PROV PER ODERZO",
+      "indirizzo": "S.DA PROVINCIALE PER ODERZO SN 31040",
+      "comune": "MANSUÃ",
+      "prov": "TV",
+      "lat": 45.813193,
+      "lon": 12.526066,
+      "prezzi": {
+        "Benzina_self": 1.879,
+        "Gasolio_self": 2.159,
+        "GPL_serv": 0.869
+      },
+      "dist": 13.93
     },
     {
       "id": 6485,
@@ -898,8 +952,8 @@
       "lat": 45.903518,
       "lon": 12.328726,
       "prezzi": {
-        "Benzina_serv": 1.899,
-        "Benzina_self": 1.899,
+        "Benzina_serv": 1.895,
+        "Benzina_self": 1.895,
         "Gasolio_serv": 2.159,
         "Gasolio_self": 2.159,
         "S-Diesel_serv": 2.259,
@@ -937,6 +991,62 @@
         "GPL_serv": 0.879
       },
       "dist": 15.17
+    },
+    {
+      "id": 29332,
+      "bandiera": "Agip Eni",
+      "nome": "PV 52772",
+      "indirizzo": "VIA PONTEBBANA 29 31010",
+      "comune": "ORSAGO",
+      "prov": "TV",
+      "lat": 45.935145,
+      "lon": 12.416146,
+      "prezzi": {
+        "Benzina_self": 1.88,
+        "Gasolio_self": 2.16,
+        "Blue Diesel_self": 2.26
+      },
+      "dist": 11.64
+    },
+    {
+      "id": 57352,
+      "bandiera": "Agip Eni",
+      "nome": "3618 TREVISO FELISSENT",
+      "indirizzo": "Viale G. G. Felissent 118",
+      "comune": "TREVISO",
+      "prov": "TV",
+      "lat": 45.70092,
+      "lon": 12.259352,
+      "prezzi": {
+        "Benzina_serv": 2.09,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.37,
+        "Gasolio_self": 2.16,
+        "Blue Diesel_serv": 2.47,
+        "Blue Diesel_self": 2.26,
+        "HVOlution_self": 2.16
+      },
+      "dist": 17.1
+    },
+    {
+      "id": 61270,
+      "bandiera": "Agip Eni",
+      "nome": "13623 VITTORIO VENETO",
+      "indirizzo": "VIA S. ANTONIO DA PADOVA  100",
+      "comune": "VITTORIO VENETO",
+      "prov": "TV",
+      "lat": 45.96709,
+      "lon": 12.318058,
+      "prezzi": {
+        "Benzina_serv": 2.11,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.39,
+        "Gasolio_self": 2.16,
+        "Metano_serv": 1.912,
+        "Blue Diesel_self": 2.26,
+        "HVOlution_self": 2.16
+      },
+      "dist": 14.26
     },
     {
       "id": 61741,
@@ -1083,40 +1193,6 @@
       "dist": 17.0
     },
     {
-      "id": 58636,
-      "bandiera": "Loro",
-      "nome": "LORO F.LLI SPA - CODOGNE'",
-      "indirizzo": "ROMA 165 31013",
-      "comune": "CODOGNÃ",
-      "prov": "TV",
-      "lat": 45.866125,
-      "lon": 12.443334,
-      "prezzi": {
-        "Benzina_serv": 1.869,
-        "Benzina_self": 1.869,
-        "Gasolio_serv": 2.169,
-        "Gasolio_self": 2.169
-      },
-      "dist": 7.7
-    },
-    {
-      "id": 4115,
-      "bandiera": "Trivengas",
-      "nome": "Trivengas",
-      "indirizzo": "VIA RUI STORT 8 31010",
-      "comune": "FARRA DI SOLIGO",
-      "prov": "TV",
-      "lat": 45.900524,
-      "lon": 12.111063,
-      "prezzi": {
-        "Benzina_serv": 1.889,
-        "Benzina_self": 1.889,
-        "Gasolio_serv": 2.169,
-        "Gasolio_self": 2.169
-      },
-      "dist": 19.7
-    },
-    {
       "id": 60864,
       "bandiera": "Retitalia",
       "nome": "RETITALIA 80104 - GAIARINE",
@@ -1245,26 +1321,6 @@
         "Supreme Diesel_self": 2.339
       },
       "dist": 14.7
-    },
-    {
-      "id": 63501,
-      "bandiera": "Sia fuel",
-      "nome": "SIA FUEL PORTOBUFFOLE'",
-      "indirizzo": "VIA PONTE MARON 1 31040",
-      "comune": "PORTOBUFFOLÃ",
-      "prov": "TV",
-      "lat": 45.860696,
-      "lon": 12.547277,
-      "prezzi": {
-        "Benzina_serv": 1.995,
-        "Benzina_self": 1.875,
-        "Gasolio_serv": 2.289,
-        "Gasolio_self": 2.169,
-        "GPL_serv": 0.859,
-        "HVO_serv": 2.289,
-        "HVO_self": 2.169
-      },
-      "dist": 15.38
     },
     {
       "id": 52516,
@@ -1552,6 +1608,26 @@
       "dist": 7.54
     },
     {
+      "id": 53443,
+      "bandiera": "Q8",
+      "nome": "Q8 Colle Umberto",
+      "indirizzo": "BOSCHETTA 20 31014",
+      "comune": "COLLE UMBERTO",
+      "prov": "TV",
+      "lat": 45.957619,
+      "lon": 12.350211,
+      "prezzi": {
+        "Benzina_serv": 2.109,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.389,
+        "Gasolio_self": 2.179,
+        "GPL_serv": 0.879,
+        "HiQ Perform+_serv": 2.474,
+        "HiQ Perform+_self": 2.294
+      },
+      "dist": 12.98
+    },
+    {
       "id": 11897,
       "bandiera": "Q8",
       "nome": "CONEGLIANO-VIA XXIV MAGGIO 42",
@@ -1615,6 +1691,28 @@
         "Gasolio_self": 2.179
       },
       "dist": 18.6
+    },
+    {
+      "id": 48562,
+      "bandiera": "Q8",
+      "nome": "Stazione di servizio Simor",
+      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
+      "comune": "GIAVERA DEL MONTELLO",
+      "prov": "TV",
+      "lat": 45.791549,
+      "lon": 12.158491,
+      "prezzi": {
+        "Benzina_serv": 2.049,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.329,
+        "Gasolio_self": 2.179,
+        "GPL_serv": 0.879,
+        "Hi-Q Diesel_serv": 2.649,
+        "Hi-Q Diesel_self": 2.499,
+        "HiQ Perform+_serv": 2.429,
+        "HiQ Perform+_self": 2.279
+      },
+      "dist": 15.87
     },
     {
       "id": 43619,
@@ -1685,6 +1783,29 @@
       "dist": 19.14
     },
     {
+      "id": 6320,
+      "bandiera": "Agip Eni",
+      "nome": "SCHIEVEN S.A.S.",
+      "indirizzo": "VIA POSTIOMA 134 31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.731982,
+      "lon": 12.232618,
+      "prezzi": {
+        "Benzina_serv": 2.108,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.388,
+        "Gasolio_self": 2.179,
+        "GPL_serv": 0.814,
+        "GPL_self": 0.814,
+        "Blue Super_serv": 2.354,
+        "Blue Super_self": 2.145,
+        "Blue Diesel_serv": 2.513,
+        "Blue Diesel_self": 2.304
+      },
+      "dist": 15.18
+    },
+    {
       "id": 34170,
       "bandiera": "Sia fuel",
       "nome": "Sia Fuel Villorba",
@@ -1694,8 +1815,8 @@
       "lat": 45.735427,
       "lon": 12.259365,
       "prezzi": {
-        "Benzina_serv": 2.019,
-        "Benzina_self": 1.899,
+        "Benzina_serv": 2.015,
+        "Benzina_self": 1.895,
         "Gasolio_serv": 2.299,
         "Gasolio_self": 2.179,
         "S-Diesel_serv": 2.399,
@@ -1713,8 +1834,8 @@
       "lat": 45.735151,
       "lon": 12.250231,
       "prezzi": {
-        "Benzina_serv": 2.019,
-        "Benzina_self": 1.899,
+        "Benzina_serv": 2.015,
+        "Benzina_self": 1.895,
         "Gasolio_serv": 2.299,
         "Gasolio_self": 2.179,
         "S-Diesel_serv": 2.399,
@@ -1977,22 +2098,6 @@
       "dist": 16.19
     },
     {
-      "id": 29332,
-      "bandiera": "Agip Eni",
-      "nome": "PV 52772",
-      "indirizzo": "VIA PONTEBBANA 29 31010",
-      "comune": "ORSAGO",
-      "prov": "TV",
-      "lat": 45.935145,
-      "lon": 12.416146,
-      "prezzi": {
-        "Benzina_self": 1.9,
-        "Gasolio_self": 2.18,
-        "Blue Diesel_self": 2.28
-      },
-      "dist": 11.64
-    },
-    {
       "id": 34460,
       "bandiera": "Agip Eni",
       "nome": "Esso",
@@ -2030,26 +2135,6 @@
         "Blue Diesel_self": 2.28
       },
       "dist": 17.81
-    },
-    {
-      "id": 57352,
-      "bandiera": "Agip Eni",
-      "nome": "3618 TREVISO FELISSENT",
-      "indirizzo": "Viale G. G. Felissent 118",
-      "comune": "TREVISO",
-      "prov": "TV",
-      "lat": 45.70092,
-      "lon": 12.259352,
-      "prezzi": {
-        "Benzina_serv": 2.11,
-        "Benzina_self": 1.9,
-        "Gasolio_serv": 2.39,
-        "Gasolio_self": 2.18,
-        "Blue Diesel_serv": 2.49,
-        "Blue Diesel_self": 2.28,
-        "HVOlution_self": 2.18
-      },
-      "dist": 17.1
     },
     {
       "id": 43950,
@@ -2090,49 +2175,6 @@
         "Blue Diesel_self": 2.3
       },
       "dist": 14.7
-    },
-    {
-      "id": 61270,
-      "bandiera": "Agip Eni",
-      "nome": "13623 VITTORIO VENETO",
-      "indirizzo": "VIA S. ANTONIO DA PADOVA  100",
-      "comune": "VITTORIO VENETO",
-      "prov": "TV",
-      "lat": 45.96709,
-      "lon": 12.318058,
-      "prezzi": {
-        "Benzina_serv": 2.11,
-        "Benzina_self": 1.9,
-        "Gasolio_serv": 2.39,
-        "Gasolio_self": 2.18,
-        "Metano_serv": 1.912,
-        "Blue Diesel_self": 2.28,
-        "HVOlution_self": 2.18
-      },
-      "dist": 14.26
-    },
-    {
-      "id": 6320,
-      "bandiera": "Agip Eni",
-      "nome": "SCHIEVEN S.A.S.",
-      "indirizzo": "VIA POSTIOMA 134 31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.731982,
-      "lon": 12.232618,
-      "prezzi": {
-        "Benzina_serv": 2.113,
-        "Benzina_self": 1.904,
-        "Gasolio_serv": 2.393,
-        "Gasolio_self": 2.184,
-        "GPL_serv": 0.814,
-        "GPL_self": 0.814,
-        "Blue Super_serv": 2.354,
-        "Blue Super_self": 2.145,
-        "Blue Diesel_serv": 2.513,
-        "Blue Diesel_self": 2.304
-      },
-      "dist": 15.18
     },
     {
       "id": 21064,
@@ -2461,48 +2503,6 @@
       "dist": 12.11
     },
     {
-      "id": 53443,
-      "bandiera": "Q8",
-      "nome": "Q8 Colle Umberto",
-      "indirizzo": "BOSCHETTA 20 31014",
-      "comune": "COLLE UMBERTO",
-      "prov": "TV",
-      "lat": 45.957619,
-      "lon": 12.350211,
-      "prezzi": {
-        "Benzina_serv": 2.129,
-        "Benzina_self": 1.919,
-        "Gasolio_serv": 2.409,
-        "Gasolio_self": 2.199,
-        "GPL_serv": 0.899,
-        "HiQ Perform+_serv": 2.474,
-        "HiQ Perform+_self": 2.294
-      },
-      "dist": 12.98
-    },
-    {
-      "id": 48562,
-      "bandiera": "Q8",
-      "nome": "Stazione di servizio Simor",
-      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
-      "comune": "GIAVERA DEL MONTELLO",
-      "prov": "TV",
-      "lat": 45.791549,
-      "lon": 12.158491,
-      "prezzi": {
-        "Benzina_serv": 2.069,
-        "Benzina_self": 1.919,
-        "Gasolio_serv": 2.349,
-        "Gasolio_self": 2.199,
-        "GPL_serv": 0.879,
-        "Hi-Q Diesel_serv": 2.649,
-        "Hi-Q Diesel_self": 2.499,
-        "HiQ Perform+_serv": 2.429,
-        "HiQ Perform+_self": 2.279
-      },
-      "dist": 15.87
-    },
-    {
       "id": 18685,
       "bandiera": "Api-Ip",
       "nome": "Totalerg Vittorio Veneto",
@@ -2565,8 +2565,8 @@
         "Gasolio_serv": 2.499,
         "Gasolio_self": 2.299,
         "GPL_serv": 0.899,
-        "Gasolio speciale_serv": 2.698,
-        "Gasolio speciale_self": 2.498
+        "Gasolio speciale_serv": 2.499,
+        "Gasolio speciale_self": 2.399
       },
       "dist": 11.84
     },
@@ -2635,11 +2635,11 @@
       "lat": 45.888039,
       "lon": 12.553085,
       "prezzi": {
-        "Benzina_serv": 1.899,
-        "Gasolio_serv": 2.189,
+        "Benzina_serv": 1.889,
+        "Gasolio_serv": 2.179,
         "GPL_serv": 0.849,
-        "Benzina Energy 98 ottani_serv": 1.999,
-        "Gasolio Energy D_serv": 2.289
+        "Benzina Energy 98 ottani_serv": 1.989,
+        "Gasolio Energy D_serv": 2.279
       },
       "dist": 16.52
     },
@@ -2938,8 +2938,8 @@
       "lat": 45.967533,
       "lon": 12.289713,
       "prezzi": {
-        "Benzina_serv": 1.879,
-        "Gasolio_serv": 2.139,
+        "Benzina_serv": 1.899,
+        "Gasolio_serv": 2.169,
         "Gasolio Premium_serv": 2.279
       },
       "dist": 14.85
