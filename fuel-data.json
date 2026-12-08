@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-07T22:07:02.298839+00:00",
+  "aggiornato": "2026-12-08T20:50:52.217338+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -308,6 +308,24 @@
         "DieselMax_self": 2.209
       },
       "dist": 8.58
+    },
+    {
+      "id": 54207,
+      "bandiera": "Vega",
+      "nome": "VEGA ODERZO",
+      "indirizzo": "Via Concordia 24  31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.794904,
+      "lon": 12.515861,
+      "prezzi": {
+        "Benzina_serv": 1.979,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.239,
+        "Gasolio_self": 2.139,
+        "GPL_serv": 0.859
+      },
+      "dist": 13.78
     },
     {
       "id": 34265,
@@ -931,24 +949,6 @@
       "dist": 0.42
     },
     {
-      "id": 54207,
-      "bandiera": "Vega",
-      "nome": "VEGA ODERZO",
-      "indirizzo": "Via Concordia 24  31046",
-      "comune": "ODERZO",
-      "prov": "TV",
-      "lat": 45.794904,
-      "lon": 12.515861,
-      "prezzi": {
-        "Benzina_serv": 1.979,
-        "Benzina_self": 1.879,
-        "Gasolio_serv": 2.259,
-        "Gasolio_self": 2.159,
-        "GPL_serv": 0.859
-      },
-      "dist": 13.78
-    },
-    {
       "id": 53529,
       "bandiera": "Tamoil",
       "nome": "6972",
@@ -974,12 +974,12 @@
       "lat": 45.689238,
       "lon": 12.392237,
       "prezzi": {
-        "Benzina_serv": 2.079,
-        "Benzina_self": 1.889,
+        "Benzina_serv": 2.059,
+        "Benzina_self": 1.869,
         "Gasolio_serv": 2.349,
         "Gasolio_self": 2.159,
-        "Benzina Shell V Power_serv": 2.189,
-        "Benzina Shell V Power_self": 2.139,
+        "Benzina Shell V Power_serv": 2.169,
+        "Benzina Shell V Power_self": 2.119,
         "Diesel Shell V Power_serv": 2.459,
         "Diesel Shell V Power_self": 2.409
       },
@@ -1124,6 +1124,29 @@
       "dist": 14.11
     },
     {
+      "id": 31162,
+      "bandiera": "Agip Eni",
+      "nome": "Stazione di servizio Eni 13638",
+      "indirizzo": "Via Liviana Scattolon 4 31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.736538,
+      "lon": 12.280419,
+      "prezzi": {
+        "Benzina_serv": 2.099,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.379,
+        "Gasolio_self": 2.159,
+        "Metano_serv": 1.899,
+        "GPL_serv": 0.814,
+        "Blue Diesel_serv": 2.479,
+        "Blue Diesel_self": 2.259,
+        "GNL_serv": 2.157,
+        "HVOlution_self": 2.159
+      },
+      "dist": 12.82
+    },
+    {
       "id": 62637,
       "bandiera": "Q8",
       "nome": "VILLORBA VIA ROMA 130",
@@ -1137,6 +1160,47 @@
         "Gasolio_self": 2.159
       },
       "dist": 11.8
+    },
+    {
+      "id": 13109,
+      "bandiera": "Agip Eni",
+      "nome": "Imp. Som-EniLive di BERTOLO MAURO & C. s.n.c.",
+      "indirizzo": "Via CROCE 6 33080",
+      "comune": "PRATA DI PORDENONE",
+      "prov": "PN",
+      "lat": 45.898576,
+      "lon": 12.576983,
+      "prezzi": {
+        "Benzina_serv": 2.09,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.37,
+        "Gasolio_self": 2.16,
+        "GPL_serv": 0.869,
+        "Blue Diesel_serv": 2.51,
+        "Blue Diesel_self": 2.3
+      },
+      "dist": 18.66
+    },
+    {
+      "id": 8684,
+      "bandiera": "Agip Eni",
+      "nome": "Celotto Alejandra & C. Snc",
+      "indirizzo": "GIACOMO MATTEOTTI 10 33077",
+      "comune": "SACILE",
+      "prov": "PN",
+      "lat": 45.960131,
+      "lon": 12.512078,
+      "prezzi": {
+        "Benzina_serv": 2.09,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.37,
+        "Gasolio_self": 2.16,
+        "Blue Super_self": 2.03,
+        "Blue Diesel_serv": 2.47,
+        "Blue Diesel_self": 2.26,
+        "HVOlution_self": 2.16
+      },
+      "dist": 18.21
     },
     {
       "id": 63354,
@@ -1456,6 +1520,87 @@
         "HVO_self": 2.145
       },
       "dist": 19.1
+    },
+    {
+      "id": 31280,
+      "bandiera": "Agip Eni",
+      "nome": "SS13 Service di Cenedese Eugenia",
+      "indirizzo": "Statale 13 Pontebbana, Km. 46, dir. treviso - 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.867828,
+      "lon": 12.273287,
+      "prezzi": {
+        "Benzina_serv": 2.115,
+        "Benzina_self": 1.885,
+        "Gasolio_serv": 2.395,
+        "Gasolio_self": 2.165,
+        "Blue Super_serv": 2.265,
+        "Blue Super_self": 2.035,
+        "Blue Diesel_serv": 2.495,
+        "Blue Diesel_self": 2.265,
+        "HVOlution_self": 2.165
+      },
+      "dist": 6.7
+    },
+    {
+      "id": 17802,
+      "bandiera": "Agip Eni",
+      "nome": "ENI",
+      "indirizzo": "POSTUMIA DI FRATTA 83/a 31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.791288,
+      "lon": 12.528346,
+      "prezzi": {
+        "Benzina_serv": 2.125,
+        "Benzina_self": 1.885,
+        "Gasolio_serv": 2.405,
+        "Gasolio_self": 2.165,
+        "GPL_serv": 0.859,
+        "Blue Super_serv": 2.114,
+        "Blue Super_self": 1.894,
+        "Blue Diesel_serv": 2.505,
+        "Blue Diesel_self": 2.265
+      },
+      "dist": 14.83
+    },
+    {
+      "id": 38333,
+      "bandiera": "Agip Eni",
+      "nome": "03627",
+      "indirizzo": "VIA POSTUMIA OVEST 82 31048",
+      "comune": "SAN BIAGIO DI CALLALTA",
+      "prov": "TV",
+      "lat": 45.675588,
+      "lon": 12.335781,
+      "prezzi": {
+        "Benzina_serv": 2.205,
+        "Benzina_self": 1.885,
+        "Gasolio_serv": 2.395,
+        "Gasolio_self": 2.165,
+        "Blue Super_self": 2.035,
+        "Blue Diesel_self": 2.265,
+        "HVOlution_serv": 2.405,
+        "HVOlution_self": 2.165
+      },
+      "dist": 18.42
+    },
+    {
+      "id": 10752,
+      "bandiera": "Agip Eni",
+      "nome": "FORCOLIN STEFANO",
+      "indirizzo": "VIA POSTUMIA OVEST 37 31048",
+      "comune": "SAN BIAGIO DI CALLALTA",
+      "prov": "TV",
+      "lat": 45.681992,
+      "lon": 12.359233,
+      "prezzi": {
+        "Benzina_self": 1.885,
+        "Gasolio_self": 2.165,
+        "Blue Diesel_self": 2.265
+      },
+      "dist": 17.68
     },
     {
       "id": 4604,
@@ -1865,26 +2010,6 @@
       "dist": 3.88
     },
     {
-      "id": 13109,
-      "bandiera": "Agip Eni",
-      "nome": "Imp. Som-EniLive di BERTOLO MAURO & C. s.n.c.",
-      "indirizzo": "Via CROCE 6 33080",
-      "comune": "PRATA DI PORDENONE",
-      "prov": "PN",
-      "lat": 45.898576,
-      "lon": 12.576983,
-      "prezzi": {
-        "Benzina_serv": 2.1,
-        "Benzina_self": 1.89,
-        "Gasolio_serv": 2.38,
-        "Gasolio_self": 2.17,
-        "GPL_serv": 0.869,
-        "Blue Diesel_serv": 2.52,
-        "Blue Diesel_self": 2.31
-      },
-      "dist": 18.66
-    },
-    {
       "id": 35140,
       "bandiera": "Api-Ip",
       "nome": "TARZO - CORBANESE",
@@ -2098,29 +2223,6 @@
       "dist": 19.14
     },
     {
-      "id": 31162,
-      "bandiera": "Agip Eni",
-      "nome": "Stazione di servizio Eni 13638",
-      "indirizzo": "Via Liviana Scattolon 4 31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.736538,
-      "lon": 12.280419,
-      "prezzi": {
-        "Benzina_serv": 2.119,
-        "Benzina_self": 1.899,
-        "Gasolio_serv": 2.399,
-        "Gasolio_self": 2.179,
-        "Metano_serv": 1.899,
-        "GPL_serv": 0.814,
-        "Blue Diesel_serv": 2.499,
-        "Blue Diesel_self": 2.279,
-        "GNL_serv": 2.157,
-        "HVOlution_self": 2.179
-      },
-      "dist": 12.82
-    },
-    {
       "id": 42118,
       "bandiera": "Tamoil",
       "nome": "TAMOIL DI EL ZAATARI SOBHI",
@@ -2135,27 +2237,6 @@
         "Benzina WR 100_self": 2.049
       },
       "dist": 14.44
-    },
-    {
-      "id": 8684,
-      "bandiera": "Agip Eni",
-      "nome": "Celotto Alejandra & C. Snc",
-      "indirizzo": "GIACOMO MATTEOTTI 10 33077",
-      "comune": "SACILE",
-      "prov": "PN",
-      "lat": 45.960131,
-      "lon": 12.512078,
-      "prezzi": {
-        "Benzina_serv": 2.11,
-        "Benzina_self": 1.9,
-        "Gasolio_serv": 2.39,
-        "Gasolio_self": 2.18,
-        "Blue Super_self": 2.05,
-        "Blue Diesel_serv": 2.49,
-        "Blue Diesel_self": 2.28,
-        "HVOlution_self": 2.18
-      },
-      "dist": 18.21
     },
     {
       "id": 48451,
@@ -2251,28 +2332,6 @@
       "dist": 5.55
     },
     {
-      "id": 31280,
-      "bandiera": "Agip Eni",
-      "nome": "SS13 Service di Cenedese Eugenia",
-      "indirizzo": "Statale 13 Pontebbana, Km. 46, dir. treviso - 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.867828,
-      "lon": 12.273287,
-      "prezzi": {
-        "Benzina_serv": 2.115,
-        "Benzina_self": 1.905,
-        "Gasolio_serv": 2.395,
-        "Gasolio_self": 2.185,
-        "Blue Super_serv": 2.265,
-        "Blue Super_self": 2.055,
-        "Blue Diesel_serv": 2.495,
-        "Blue Diesel_self": 2.285,
-        "HVOlution_self": 2.185
-      },
-      "dist": 6.7
-    },
-    {
       "id": 60925,
       "bandiera": "Agip Eni",
       "nome": "ENI PV 13560",
@@ -2295,28 +2354,6 @@
       "dist": 17.81
     },
     {
-      "id": 17802,
-      "bandiera": "Agip Eni",
-      "nome": "ENI",
-      "indirizzo": "POSTUMIA DI FRATTA 83/a 31046",
-      "comune": "ODERZO",
-      "prov": "TV",
-      "lat": 45.791288,
-      "lon": 12.528346,
-      "prezzi": {
-        "Benzina_serv": 2.125,
-        "Benzina_self": 1.905,
-        "Gasolio_serv": 2.405,
-        "Gasolio_self": 2.185,
-        "GPL_serv": 0.859,
-        "Blue Super_serv": 2.114,
-        "Blue Super_self": 1.894,
-        "Blue Diesel_serv": 2.505,
-        "Blue Diesel_self": 2.285
-      },
-      "dist": 14.83
-    },
-    {
       "id": 15091,
       "bandiera": "Agip Eni",
       "nome": "RWM SNC",
@@ -2332,43 +2369,6 @@
         "HVOlution_self": 2.185
       },
       "dist": 13.22
-    },
-    {
-      "id": 38333,
-      "bandiera": "Agip Eni",
-      "nome": "03627",
-      "indirizzo": "VIA POSTUMIA OVEST 82 31048",
-      "comune": "SAN BIAGIO DI CALLALTA",
-      "prov": "TV",
-      "lat": 45.675588,
-      "lon": 12.335781,
-      "prezzi": {
-        "Benzina_serv": 2.205,
-        "Benzina_self": 1.905,
-        "Gasolio_serv": 2.395,
-        "Gasolio_self": 2.185,
-        "Blue Super_self": 2.055,
-        "Blue Diesel_self": 2.285,
-        "HVOlution_serv": 2.405,
-        "HVOlution_self": 2.185
-      },
-      "dist": 18.42
-    },
-    {
-      "id": 10752,
-      "bandiera": "Agip Eni",
-      "nome": "FORCOLIN STEFANO",
-      "indirizzo": "VIA POSTUMIA OVEST 37 31048",
-      "comune": "SAN BIAGIO DI CALLALTA",
-      "prov": "TV",
-      "lat": 45.681992,
-      "lon": 12.359233,
-      "prezzi": {
-        "Benzina_self": 1.905,
-        "Gasolio_self": 2.185,
-        "Blue Diesel_self": 2.285
-      },
-      "dist": 17.68
     },
     {
       "id": 21052,
@@ -2565,7 +2565,7 @@
         "Gasolio_serv": 2.499,
         "Gasolio_self": 2.299,
         "GPL_serv": 0.899,
-        "Gasolio speciale_serv": 2.499,
+        "Gasolio speciale_serv": 2.599,
         "Gasolio speciale_self": 2.399
       },
       "dist": 11.84
