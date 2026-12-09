@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T20:50:52.217338+00:00",
+  "aggiornato": "2026-12-09T23:42:01.695957+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -157,8 +157,8 @@
       "lat": 45.706189,
       "lon": 12.443084,
       "prezzi": {
-        "Benzina_serv": 1.867,
-        "Benzina_self": 1.867,
+        "Benzina_serv": 1.865,
+        "Benzina_self": 1.865,
         "Gasolio_serv": 2.137,
         "Gasolio_self": 2.137
       },
@@ -248,6 +248,22 @@
         "Gasolio_self": 2.139
       },
       "dist": 10.12
+    },
+    {
+      "id": 7281,
+      "bandiera": "Q8",
+      "nome": "MANSUE' - STRADA PROV PER ODERZO",
+      "indirizzo": "S.DA PROVINCIALE PER ODERZO SN 31040",
+      "comune": "MANSUÃ",
+      "prov": "TV",
+      "lat": 45.813193,
+      "lon": 12.526066,
+      "prezzi": {
+        "Benzina_self": 1.869,
+        "Gasolio_self": 2.139,
+        "GPL_serv": 0.869
+      },
+      "dist": 13.93
     },
     {
       "id": 32454,
@@ -453,6 +469,21 @@
       "dist": 9.67
     },
     {
+      "id": 22355,
+      "bandiera": "Q8",
+      "nome": "BRUGNERA VIA I.SANTAROSSA 2-LOC.MARON",
+      "indirizzo": "VIA I.SANTAROSSA - LOC.MARON 2 33070",
+      "comune": "BRUGNERA",
+      "prov": "PN",
+      "lat": 45.894151,
+      "lon": 12.556471,
+      "prezzi": {
+        "Benzina_self": 1.869,
+        "Gasolio_self": 2.149
+      },
+      "dist": 17.0
+    },
+    {
       "id": 5023,
       "bandiera": "Termoveneta srl",
       "nome": "Termoveneta srl (Caneva)",
@@ -563,22 +594,6 @@
       "dist": 13.83
     },
     {
-      "id": 7281,
-      "bandiera": "Q8",
-      "nome": "MANSUE' - STRADA PROV PER ODERZO",
-      "indirizzo": "S.DA PROVINCIALE PER ODERZO SN 31040",
-      "comune": "MANSUÃ",
-      "prov": "TV",
-      "lat": 45.813193,
-      "lon": 12.526066,
-      "prezzi": {
-        "Benzina_self": 1.869,
-        "Gasolio_self": 2.149,
-        "GPL_serv": 0.869
-      },
-      "dist": 13.93
-    },
-    {
       "id": 6485,
       "bandiera": "Q8",
       "nome": "MOTTA DI LIVENZA S.S. 53 POSTUMIA KM 94+707",
@@ -588,7 +603,7 @@
       "lat": 45.782366,
       "lon": 12.583916,
       "prezzi": {
-        "Benzina_self": 1.869,
+        "Benzina_self": 1.859,
         "Gasolio_self": 2.149
       },
       "dist": 19.21
@@ -687,6 +702,27 @@
       "dist": 15.02
     },
     {
+      "id": 50883,
+      "bandiera": "Bogoni",
+      "nome": "BOGONI ALFONSO & C. - S.A.S. DI BOGONI CARLO & C. (PRATA)",
+      "indirizzo": "VIA PUJA 14 33080",
+      "comune": "PRATA DI PORDENONE",
+      "prov": "PN",
+      "lat": 45.890468,
+      "lon": 12.586843,
+      "prezzi": {
+        "Benzina_serv": 1.855,
+        "Benzina_self": 1.855,
+        "Gasolio_serv": 2.155,
+        "Gasolio_self": 2.155,
+        "Gasolio speciale_serv": 2.165,
+        "Gasolio speciale_self": 2.165,
+        "HVO_serv": 2.135,
+        "HVO_self": 2.135
+      },
+      "dist": 19.1
+    },
+    {
       "id": 7486,
       "bandiera": "AZZALINI ENERGIE",
       "nome": "AZZALINI ENERGIE ORMELLE",
@@ -774,19 +810,22 @@
       "dist": 6.5
     },
     {
-      "id": 22355,
-      "bandiera": "Q8",
-      "nome": "BRUGNERA VIA I.SANTAROSSA 2-LOC.MARON",
-      "indirizzo": "VIA I.SANTAROSSA - LOC.MARON 2 33070",
+      "id": 61741,
+      "bandiera": "San Marco Petroli",
+      "nome": "SMP BRUGNERA",
+      "indirizzo": "Via Casut 28a  33070",
       "comune": "BRUGNERA",
       "prov": "PN",
-      "lat": 45.894151,
-      "lon": 12.556471,
+      "lat": 45.926403,
+      "lon": 12.552404,
       "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.159
+        "Benzina_self": 1.865,
+        "Gasolio_self": 2.159,
+        "GPL_serv": 0.849,
+        "F101_self": 2.065,
+        "GP DIESEL_self": 2.159
       },
-      "dist": 17.0
+      "dist": 18.28
     },
     {
       "id": 11771,
@@ -835,6 +874,26 @@
         "Gasolio_self": 2.159
       },
       "dist": 17.29
+    },
+    {
+      "id": 53443,
+      "bandiera": "Q8",
+      "nome": "Q8 Colle Umberto",
+      "indirizzo": "BOSCHETTA 20 31014",
+      "comune": "COLLE UMBERTO",
+      "prov": "TV",
+      "lat": 45.957619,
+      "lon": 12.350211,
+      "prezzi": {
+        "Benzina_serv": 2.089,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.369,
+        "Gasolio_self": 2.159,
+        "GPL_serv": 0.879,
+        "HiQ Perform+_serv": 2.474,
+        "HiQ Perform+_self": 2.294
+      },
+      "dist": 12.98
     },
     {
       "id": 11897,
@@ -947,6 +1006,38 @@
         "GP DIESEL_self": 2.289
       },
       "dist": 0.42
+    },
+    {
+      "id": 61728,
+      "bandiera": "San Marco Petroli",
+      "nome": "SMP MASERADA SUL PIAVE",
+      "indirizzo": "Via Papadopoli Sud 2  31052",
+      "comune": "MASERADA SUL PIAVE",
+      "prov": "TV",
+      "lat": 45.742589,
+      "lon": 12.325691,
+      "prezzi": {
+        "Benzina_self": 1.879,
+        "Gasolio_self": 2.159,
+        "F101_self": 2.079,
+        "REHVO_self": 2.144
+      },
+      "dist": 11.1
+    },
+    {
+      "id": 12084,
+      "bandiera": "Api-Ip",
+      "nome": "PONTE DI PIAVE",
+      "indirizzo": "VIA POSTUMIA  31047",
+      "comune": "PONTE DI PIAVE",
+      "prov": "TV",
+      "lat": 45.715471,
+      "lon": 12.462796,
+      "prezzi": {
+        "Benzina_self": 1.869,
+        "Gasolio_self": 2.159
+      },
+      "dist": 16.43
     },
     {
       "id": 53529,
@@ -1483,43 +1574,19 @@
       "dist": 15.79
     },
     {
-      "id": 61741,
-      "bandiera": "San Marco Petroli",
-      "nome": "SMP BRUGNERA",
-      "indirizzo": "Via Casut 28a  33070",
+      "id": 21064,
+      "bandiera": "Agip Eni",
+      "nome": "eni",
+      "indirizzo": "via ungaresca, HOXHA BLEDAR 30 33070",
       "comune": "BRUGNERA",
       "prov": "PN",
-      "lat": 45.926403,
-      "lon": 12.552404,
+      "lat": 45.909218,
+      "lon": 12.543267,
       "prezzi": {
-        "Benzina_self": 1.865,
-        "Gasolio_self": 2.165,
-        "GPL_serv": 0.849,
-        "F101_self": 2.065,
-        "GP DIESEL_self": 2.165
+        "Benzina_self": 1.885,
+        "Gasolio_self": 2.165
       },
-      "dist": 18.28
-    },
-    {
-      "id": 50883,
-      "bandiera": "Bogoni",
-      "nome": "BOGONI ALFONSO & C. - S.A.S. DI BOGONI CARLO & C. (PRATA)",
-      "indirizzo": "VIA PUJA 14 33080",
-      "comune": "PRATA DI PORDENONE",
-      "prov": "PN",
-      "lat": 45.890468,
-      "lon": 12.586843,
-      "prezzi": {
-        "Benzina_serv": 1.865,
-        "Benzina_self": 1.865,
-        "Gasolio_serv": 2.165,
-        "Gasolio_self": 2.165,
-        "Gasolio speciale_serv": 2.165,
-        "Gasolio speciale_self": 2.165,
-        "HVO_serv": 2.145,
-        "HVO_self": 2.145
-      },
-      "dist": 19.1
+      "dist": 16.73
     },
     {
       "id": 31280,
@@ -1542,6 +1609,28 @@
         "HVOlution_self": 2.165
       },
       "dist": 6.7
+    },
+    {
+      "id": 60925,
+      "bandiera": "Agip Eni",
+      "nome": "ENI PV 13560",
+      "indirizzo": "Via Castelletto 2  31051",
+      "comune": "FOLLINA",
+      "prov": "TV",
+      "lat": 45.924739,
+      "lon": 12.1547,
+      "prezzi": {
+        "Benzina_serv": 2.125,
+        "Benzina_self": 1.885,
+        "Gasolio_serv": 2.405,
+        "Gasolio_self": 2.165,
+        "GPL_serv": 0.869,
+        "Blue Diesel_serv": 2.505,
+        "Blue Diesel_self": 2.265,
+        "HVOlution_serv": 2.405,
+        "HVOlution_self": 2.165
+      },
+      "dist": 17.81
     },
     {
       "id": 17802,
@@ -1624,6 +1713,20 @@
       "dist": 8.36
     },
     {
+      "id": 62772,
+      "bandiera": "Sarni Oil",
+      "nome": "CERVADA EST",
+      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.942436,
+      "lon": 12.304508,
+      "prezzi": {
+        "Gasolio_self": 2.168
+      },
+      "dist": 11.84
+    },
+    {
       "id": 56060,
       "bandiera": "Energyca",
       "nome": "Energyca Francenigo",
@@ -1661,21 +1764,6 @@
         "Gasolio speciale_self": 2.298
       },
       "dist": 12.01
-    },
-    {
-      "id": 12084,
-      "bandiera": "Api-Ip",
-      "nome": "PONTE DI PIAVE",
-      "indirizzo": "VIA POSTUMIA  31047",
-      "comune": "PONTE DI PIAVE",
-      "prov": "TV",
-      "lat": 45.715471,
-      "lon": 12.462796,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.168
-      },
-      "dist": 16.43
     },
     {
       "id": 16587,
@@ -1985,6 +2073,21 @@
       "dist": 13.48
     },
     {
+      "id": 35140,
+      "bandiera": "Api-Ip",
+      "nome": "TARZO - CORBANESE",
+      "indirizzo": "VIA XXV APRILE  31020",
+      "comune": "TARZO",
+      "prov": "TV",
+      "lat": 45.969993,
+      "lon": 12.233248,
+      "prezzi": {
+        "Benzina_self": 1.869,
+        "Gasolio_self": 2.169
+      },
+      "dist": 16.99
+    },
+    {
       "id": 52518,
       "bandiera": "Pompe Bianche",
       "nome": "GPOL TEZZE",
@@ -2010,19 +2113,19 @@
       "dist": 3.88
     },
     {
-      "id": 35140,
-      "bandiera": "Api-Ip",
-      "nome": "TARZO - CORBANESE",
-      "indirizzo": "VIA XXV APRILE  31020",
-      "comune": "TARZO",
+      "id": 15214,
+      "bandiera": "Pompe Bianche",
+      "nome": "SOTTANA",
+      "indirizzo": "VIA SAN ROCCO 40 31040",
+      "comune": "GIAVERA DEL MONTELLO",
       "prov": "TV",
-      "lat": 45.969993,
-      "lon": 12.233248,
+      "lat": 45.785625,
+      "lon": 12.178707,
       "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.177
+        "Benzina_self": 1.89,
+        "Gasolio_self": 2.17
       },
-      "dist": 16.99
+      "dist": 14.68
     },
     {
       "id": 62493,
@@ -2110,26 +2213,6 @@
       "dist": 7.54
     },
     {
-      "id": 53443,
-      "bandiera": "Q8",
-      "nome": "Q8 Colle Umberto",
-      "indirizzo": "BOSCHETTA 20 31014",
-      "comune": "COLLE UMBERTO",
-      "prov": "TV",
-      "lat": 45.957619,
-      "lon": 12.350211,
-      "prezzi": {
-        "Benzina_serv": 2.109,
-        "Benzina_self": 1.899,
-        "Gasolio_serv": 2.389,
-        "Gasolio_self": 2.179,
-        "GPL_serv": 0.879,
-        "HiQ Perform+_serv": 2.474,
-        "HiQ Perform+_self": 2.294
-      },
-      "dist": 12.98
-    },
-    {
       "id": 61704,
       "bandiera": "San Marco Petroli",
       "nome": "SMP CONEGLIANO, Viale Venezia",
@@ -2185,23 +2268,6 @@
         "Gasolio_self": 2.179
       },
       "dist": 10.62
-    },
-    {
-      "id": 61728,
-      "bandiera": "San Marco Petroli",
-      "nome": "SMP MASERADA SUL PIAVE",
-      "indirizzo": "Via Papadopoli Sud 2  31052",
-      "comune": "MASERADA SUL PIAVE",
-      "prov": "TV",
-      "lat": 45.742589,
-      "lon": 12.325691,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.179,
-        "F101_self": 2.079,
-        "REHVO_self": 2.164
-      },
-      "dist": 11.1
     },
     {
       "id": 7962,
@@ -2297,21 +2363,6 @@
       "dist": 14.7
     },
     {
-      "id": 21064,
-      "bandiera": "Agip Eni",
-      "nome": "eni",
-      "indirizzo": "via ungaresca, HOXHA BLEDAR 30 33070",
-      "comune": "BRUGNERA",
-      "prov": "PN",
-      "lat": 45.909218,
-      "lon": 12.543267,
-      "prezzi": {
-        "Benzina_self": 1.905,
-        "Gasolio_self": 2.185
-      },
-      "dist": 16.73
-    },
-    {
       "id": 7345,
       "bandiera": "Agip Eni",
       "nome": "RUSSO SAS CONEGLIANO",
@@ -2330,28 +2381,6 @@
         "HVOlution_self": 2.185
       },
       "dist": 5.55
-    },
-    {
-      "id": 60925,
-      "bandiera": "Agip Eni",
-      "nome": "ENI PV 13560",
-      "indirizzo": "Via Castelletto 2  31051",
-      "comune": "FOLLINA",
-      "prov": "TV",
-      "lat": 45.924739,
-      "lon": 12.1547,
-      "prezzi": {
-        "Benzina_serv": 2.125,
-        "Benzina_self": 1.905,
-        "Gasolio_serv": 2.405,
-        "Gasolio_self": 2.185,
-        "GPL_serv": 0.869,
-        "Blue Diesel_serv": 2.505,
-        "Blue Diesel_self": 2.285,
-        "HVOlution_serv": 2.405,
-        "HVOlution_self": 2.185
-      },
-      "dist": 17.81
     },
     {
       "id": 15091,
@@ -2424,19 +2453,21 @@
       "dist": 12.11
     },
     {
-      "id": 15214,
-      "bandiera": "Pompe Bianche",
-      "nome": "SOTTANA",
-      "indirizzo": "VIA SAN ROCCO 40 31040",
-      "comune": "GIAVERA DEL MONTELLO",
+      "id": 18685,
+      "bandiera": "Api-Ip",
+      "nome": "Totalerg Vittorio Veneto",
+      "indirizzo": "via Sant'Antonio da Padova 249 31029",
+      "comune": "VITTORIO VENETO",
       "prov": "TV",
-      "lat": 45.785625,
-      "lon": 12.178707,
+      "lat": 45.968802,
+      "lon": 12.31481,
       "prezzi": {
-        "Benzina_self": 1.909,
+        "Benzina_serv": 2.089,
+        "Benzina_self": 1.889,
+        "Gasolio_serv": 2.389,
         "Gasolio_self": 2.189
       },
-      "dist": 14.68
+      "dist": 14.49
     },
     {
       "id": 10982,
@@ -2503,21 +2534,24 @@
       "dist": 15.72
     },
     {
-      "id": 18685,
-      "bandiera": "Api-Ip",
-      "nome": "Totalerg Vittorio Veneto",
-      "indirizzo": "via Sant'Antonio da Padova 249 31029",
-      "comune": "VITTORIO VENETO",
+      "id": 36253,
+      "bandiera": "Sarni Oil",
+      "nome": "CERVADA EST",
+      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
+      "comune": "CONEGLIANO",
       "prov": "TV",
-      "lat": 45.968802,
-      "lon": 12.31481,
+      "lat": 45.942436,
+      "lon": 12.304508,
       "prezzi": {
         "Benzina_serv": 2.099,
         "Benzina_self": 1.899,
-        "Gasolio_serv": 2.418,
-        "Gasolio_self": 2.218
+        "Gasolio_serv": 2.399,
+        "Gasolio_self": 2.199,
+        "GPL_serv": 0.899,
+        "Gasolio speciale_serv": 2.599,
+        "Gasolio speciale_self": 2.399
       },
-      "dist": 14.49
+      "dist": 11.84
     },
     {
       "id": 12813,
@@ -2535,40 +2569,6 @@
         "Gasolio_self": 2.28
       },
       "dist": 18.57
-    },
-    {
-      "id": 62772,
-      "bandiera": "Sarni Oil",
-      "nome": "CERVADA EST",
-      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.942436,
-      "lon": 12.304508,
-      "prezzi": {
-        "Gasolio_self": 2.299
-      },
-      "dist": 11.84
-    },
-    {
-      "id": 36253,
-      "bandiera": "Sarni Oil",
-      "nome": "CERVADA EST",
-      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.942436,
-      "lon": 12.304508,
-      "prezzi": {
-        "Benzina_serv": 2.099,
-        "Benzina_self": 1.939,
-        "Gasolio_serv": 2.499,
-        "Gasolio_self": 2.299,
-        "GPL_serv": 0.899,
-        "Gasolio speciale_serv": 2.599,
-        "Gasolio speciale_self": 2.399
-      },
-      "dist": 11.84
     },
     {
       "id": 13485,
