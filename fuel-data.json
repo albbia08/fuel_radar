@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14T00:06:46.380577+00:00",
+  "aggiornato": "2026-12-15T05:38:30.705976+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -7,6 +7,40 @@
     "raggio_km": 20.0
   },
   "impianti": [
+    {
+      "id": 14603,
+      "bandiera": "Pompe Bianche",
+      "nome": "JET+",
+      "indirizzo": "VIA DELLA VALLATA 52 31029",
+      "comune": "VITTORIO VENETO",
+      "prov": "TV",
+      "lat": 46.006749,
+      "lon": 12.277604,
+      "prezzi": {
+        "Benzina_serv": 1.876,
+        "Benzina_self": 1.838,
+        "Gasolio_serv": 2.136,
+        "Gasolio_self": 2.098
+      },
+      "dist": 19.29
+    },
+    {
+      "id": 5010,
+      "bandiera": "Termoveneta srl",
+      "nome": "Termoveneta srl (Cordignano)",
+      "indirizzo": "Statale 13 Pontebbana, Km. 62+500, dir. lato sx - 31016",
+      "comune": "CORDIGNANO",
+      "prov": "TV",
+      "lat": 45.943175,
+      "lon": 12.446271,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.129,
+        "Gasolio_self": 2.109
+      },
+      "dist": 13.57
+    },
     {
       "id": 50178,
       "bandiera": "Oil Italia",
@@ -24,23 +58,6 @@
         "GPL_serv": 0.849
       },
       "dist": 9.73
-    },
-    {
-      "id": 14603,
-      "bandiera": "Pompe Bianche",
-      "nome": "JET+",
-      "indirizzo": "VIA DELLA VALLATA 52 31029",
-      "comune": "VITTORIO VENETO",
-      "prov": "TV",
-      "lat": 46.006749,
-      "lon": 12.277604,
-      "prezzi": {
-        "Benzina_serv": 1.896,
-        "Benzina_self": 1.858,
-        "Gasolio_serv": 2.156,
-        "Gasolio_self": 2.118
-      },
-      "dist": 19.29
     },
     {
       "id": 46140,
@@ -200,6 +217,23 @@
       "dist": 14.34
     },
     {
+      "id": 11221,
+      "bandiera": "Pompe Bianche",
+      "nome": "Oleochimica del Piave",
+      "indirizzo": "VIA TRIESTE 259/E 31030",
+      "comune": "ARCADE",
+      "prov": "TV",
+      "lat": 45.783098,
+      "lon": 12.236712,
+      "prezzi": {
+        "Benzina_serv": 1.899,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.179,
+        "Gasolio_self": 2.129
+      },
+      "dist": 10.93
+    },
+    {
       "id": 58636,
       "bandiera": "Loro",
       "nome": "LORO F.LLI SPA - CODOGNE'",
@@ -230,23 +264,6 @@
         "Gasolio_self": 2.129
       },
       "dist": 12.74
-    },
-    {
-      "id": 5010,
-      "bandiera": "Termoveneta srl",
-      "nome": "Termoveneta srl (Cordignano)",
-      "indirizzo": "Statale 13 Pontebbana, Km. 62+500, dir. lato sx - 31016",
-      "comune": "CORDIGNANO",
-      "prov": "TV",
-      "lat": 45.943175,
-      "lon": 12.446271,
-      "prezzi": {
-        "Benzina_serv": 1.869,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.149,
-        "Gasolio_self": 2.129
-      },
-      "dist": 13.57
     },
     {
       "id": 62492,
@@ -367,6 +384,22 @@
       "dist": 17.17
     },
     {
+      "id": 8853,
+      "bandiera": "bioil",
+      "nome": "Bioil",
+      "indirizzo": "PIANA DELLA SERNAGLIA 9 31020",
+      "comune": "SERNAGLIA DELLA BATTAGLIA",
+      "prov": "TV",
+      "lat": 45.870224,
+      "lon": 12.159339,
+      "prezzi": {
+        "Benzina_self": 1.849,
+        "Gasolio_self": 2.129,
+        "GPL_serv": 0.859
+      },
+      "dist": 15.17
+    },
+    {
       "id": 6490,
       "bandiera": "Q8",
       "nome": "TREVISO V.LE FELISSENT 104",
@@ -479,21 +512,21 @@
       "dist": 9.67
     },
     {
-      "id": 11221,
-      "bandiera": "Pompe Bianche",
-      "nome": "Oleochimica del Piave",
-      "indirizzo": "VIA TRIESTE 259/E 31030",
-      "comune": "ARCADE",
-      "prov": "TV",
-      "lat": 45.783098,
-      "lon": 12.236712,
+      "id": 5023,
+      "bandiera": "Termoveneta srl",
+      "nome": "Termoveneta srl (Caneva)",
+      "indirizzo": "VIA SACILE 45 33070",
+      "comune": "CANEVA",
+      "prov": "PN",
+      "lat": 45.975047,
+      "lon": 12.485975,
       "prezzi": {
-        "Benzina_serv": 1.899,
+        "Benzina_serv": 1.859,
         "Benzina_self": 1.859,
-        "Gasolio_serv": 2.199,
+        "Gasolio_serv": 2.139,
         "Gasolio_self": 2.139
       },
-      "dist": 10.93
+      "dist": 18.22
     },
     {
       "id": 62630,
@@ -790,6 +823,46 @@
       "dist": 11.64
     },
     {
+      "id": 57352,
+      "bandiera": "Agip Eni",
+      "nome": "3618 TREVISO FELISSENT",
+      "indirizzo": "Viale G. G. Felissent 118",
+      "comune": "TREVISO",
+      "prov": "TV",
+      "lat": 45.70092,
+      "lon": 12.259352,
+      "prezzi": {
+        "Benzina_serv": 2.09,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.35,
+        "Gasolio_self": 2.14,
+        "Blue Diesel_serv": 2.45,
+        "Blue Diesel_self": 2.24,
+        "HVOlution_self": 2.14
+      },
+      "dist": 17.1
+    },
+    {
+      "id": 61270,
+      "bandiera": "Agip Eni",
+      "nome": "13623 VITTORIO VENETO",
+      "indirizzo": "VIA S. ANTONIO DA PADOVA  100",
+      "comune": "VITTORIO VENETO",
+      "prov": "TV",
+      "lat": 45.96709,
+      "lon": 12.318058,
+      "prezzi": {
+        "Benzina_serv": 2.09,
+        "Benzina_self": 1.88,
+        "Gasolio_serv": 2.35,
+        "Gasolio_self": 2.14,
+        "Metano_serv": 1.912,
+        "Blue Diesel_self": 2.24,
+        "HVOlution_self": 2.14
+      },
+      "dist": 14.26
+    },
+    {
       "id": 61741,
       "bandiera": "San Marco Petroli",
       "nome": "SMP BRUGNERA",
@@ -949,23 +1022,6 @@
         "Gasolio_self": 2.149
       },
       "dist": 15.1
-    },
-    {
-      "id": 5023,
-      "bandiera": "Termoveneta srl",
-      "nome": "Termoveneta srl (Caneva)",
-      "indirizzo": "VIA SACILE 45 33070",
-      "comune": "CANEVA",
-      "prov": "PN",
-      "lat": 45.975047,
-      "lon": 12.485975,
-      "prezzi": {
-        "Benzina_serv": 1.869,
-        "Benzina_self": 1.869,
-        "Gasolio_serv": 2.149,
-        "Gasolio_self": 2.149
-      },
-      "dist": 18.22
     },
     {
       "id": 11777,
@@ -1511,6 +1567,25 @@
       "dist": 11.1
     },
     {
+      "id": 30464,
+      "bandiera": "Esso",
+      "nome": "TORMENA NICOLA Pieve di Soligo",
+      "indirizzo": "VIA CHISINI 123 31053",
+      "comune": "PIEVE DI SOLIGO",
+      "prov": "TV",
+      "lat": 45.895387,
+      "lon": 12.177712,
+      "prezzi": {
+        "Benzina_serv": 1.879,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.159,
+        "Gasolio_self": 2.159,
+        "Supreme Diesel_serv": 2.339,
+        "Supreme Diesel_self": 2.339
+      },
+      "dist": 14.7
+    },
+    {
       "id": 53529,
       "bandiera": "Tamoil",
       "nome": "6972",
@@ -1596,22 +1671,6 @@
         "S-Diesel_self": 2.259
       },
       "dist": 7.17
-    },
-    {
-      "id": 8853,
-      "bandiera": "bioil",
-      "nome": "Bioil",
-      "indirizzo": "PIANA DELLA SERNAGLIA 9 31020",
-      "comune": "SERNAGLIA DELLA BATTAGLIA",
-      "prov": "TV",
-      "lat": 45.870224,
-      "lon": 12.159339,
-      "prezzi": {
-        "Benzina_self": 1.889,
-        "Gasolio_self": 2.159,
-        "GPL_serv": 0.879
-      },
-      "dist": 15.17
     },
     {
       "id": 62296,
@@ -1884,26 +1943,6 @@
       "dist": 17.81
     },
     {
-      "id": 57352,
-      "bandiera": "Agip Eni",
-      "nome": "3618 TREVISO FELISSENT",
-      "indirizzo": "Viale G. G. Felissent 118",
-      "comune": "TREVISO",
-      "prov": "TV",
-      "lat": 45.70092,
-      "lon": 12.259352,
-      "prezzi": {
-        "Benzina_serv": 2.09,
-        "Benzina_self": 1.88,
-        "Gasolio_serv": 2.37,
-        "Gasolio_self": 2.16,
-        "Blue Diesel_serv": 2.47,
-        "Blue Diesel_self": 2.26,
-        "HVOlution_self": 2.16
-      },
-      "dist": 17.1
-    },
-    {
       "id": 54880,
       "bandiera": "Agip Eni",
       "nome": "FUEL FM",
@@ -1921,26 +1960,6 @@
         "Blue Diesel_self": 2.3
       },
       "dist": 14.7
-    },
-    {
-      "id": 61270,
-      "bandiera": "Agip Eni",
-      "nome": "13623 VITTORIO VENETO",
-      "indirizzo": "VIA S. ANTONIO DA PADOVA  100",
-      "comune": "VITTORIO VENETO",
-      "prov": "TV",
-      "lat": 45.96709,
-      "lon": 12.318058,
-      "prezzi": {
-        "Benzina_serv": 2.09,
-        "Benzina_self": 1.88,
-        "Gasolio_serv": 2.37,
-        "Gasolio_self": 2.16,
-        "Metano_serv": 1.912,
-        "Blue Diesel_self": 2.26,
-        "HVOlution_self": 2.16
-      },
-      "dist": 14.26
     },
     {
       "id": 21064,
@@ -2186,6 +2205,28 @@
       "dist": 16.81
     },
     {
+      "id": 61518,
+      "bandiera": "Q8",
+      "nome": "Q8",
+      "indirizzo": "VIA POSTIOMA 27 31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.740234,
+      "lon": 12.291215,
+      "prezzi": {
+        "Benzina_serv": 2.049,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.319,
+        "Gasolio_self": 2.169,
+        "GPL_serv": 0.859,
+        "Hi-Q Diesel_serv": 2.599,
+        "Hi-Q Diesel_self": 2.499,
+        "HVO_serv": 2.309,
+        "HVO_self": 2.159
+      },
+      "dist": 12.11
+    },
+    {
       "id": 55024,
       "bandiera": "Esso",
       "nome": "ESSO",
@@ -2224,25 +2265,6 @@
         "Supreme Diesel_self": 2.299
       },
       "dist": 13.55
-    },
-    {
-      "id": 30464,
-      "bandiera": "Esso",
-      "nome": "TORMENA NICOLA Pieve di Soligo",
-      "indirizzo": "VIA CHISINI 123 31053",
-      "comune": "PIEVE DI SOLIGO",
-      "prov": "TV",
-      "lat": 45.895387,
-      "lon": 12.177712,
-      "prezzi": {
-        "Benzina_serv": 1.879,
-        "Benzina_self": 1.879,
-        "Gasolio_serv": 2.169,
-        "Gasolio_self": 2.169,
-        "Supreme Diesel_serv": 2.339,
-        "Supreme Diesel_self": 2.339
-      },
-      "dist": 14.7
     },
     {
       "id": 37407,
@@ -2465,28 +2487,6 @@
       "dist": 15.72
     },
     {
-      "id": 61518,
-      "bandiera": "Q8",
-      "nome": "Q8",
-      "indirizzo": "VIA POSTIOMA 27 31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.740234,
-      "lon": 12.291215,
-      "prezzi": {
-        "Benzina_serv": 2.049,
-        "Benzina_self": 1.899,
-        "Gasolio_serv": 2.339,
-        "Gasolio_self": 2.189,
-        "GPL_serv": 0.859,
-        "Hi-Q Diesel_serv": 2.599,
-        "Hi-Q Diesel_self": 2.499,
-        "HVO_serv": 2.309,
-        "HVO_self": 2.159
-      },
-      "dist": 12.11
-    },
-    {
       "id": 18685,
       "bandiera": "Api-Ip",
       "nome": "Totalerg Vittorio Veneto",
@@ -2597,10 +2597,10 @@
       "lat": 45.940745,
       "lon": 12.561111,
       "prezzi": {
-        "Benzina_serv": 2.433,
-        "Benzina_self": 2.233,
-        "Gasolio_serv": 2.74,
-        "Gasolio_self": 2.54,
+        "Benzina_serv": 2.446,
+        "Benzina_self": 2.246,
+        "Gasolio_serv": 2.665,
+        "Gasolio_self": 2.465,
         "Gasolio speciale_serv": 2.781,
         "Gasolio speciale_self": 2.581
       },
@@ -2616,10 +2616,10 @@
       "lat": 45.942151,
       "lon": 12.562335,
       "prezzi": {
-        "Benzina_serv": 2.433,
-        "Benzina_self": 2.233,
-        "Gasolio_serv": 2.74,
-        "Gasolio_self": 2.54,
+        "Benzina_serv": 2.446,
+        "Benzina_self": 2.246,
+        "Gasolio_serv": 2.665,
+        "Gasolio_self": 2.465,
         "Gasolio speciale_serv": 2.781,
         "Gasolio speciale_self": 2.581
       },
@@ -2909,7 +2909,7 @@
       "lat": 45.702982,
       "lon": 12.25918,
       "prezzi": {
-        "GPL_serv": 0.849
+        "GPL_serv": 0.859
       },
       "dist": 16.9
     },
