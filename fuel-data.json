@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-15T05:38:30.705976+00:00",
+  "aggiornato": "2026-12-16T03:56:27.870221+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -60,6 +60,23 @@
       "dist": 9.73
     },
     {
+      "id": 10848,
+      "bandiera": "Energyca",
+      "nome": "STAZIONE DI SERVIZIO ENERGYCA",
+      "indirizzo": "VIALE VENEZIA 28 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.874102,
+      "lon": 12.281546,
+      "prezzi": {
+        "Benzina_serv": 1.868,
+        "Benzina_self": 1.868,
+        "Gasolio_serv": 2.118,
+        "Gasolio_self": 2.118
+      },
+      "dist": 6.5
+    },
+    {
       "id": 46140,
       "bandiera": "bioil",
       "nome": "Bioil",
@@ -111,6 +128,23 @@
         "Gasolio speciale_self": 2.389
       },
       "dist": 5.52
+    },
+    {
+      "id": 58636,
+      "bandiera": "Loro",
+      "nome": "LORO F.LLI SPA - CODOGNE'",
+      "indirizzo": "ROMA 165 31013",
+      "comune": "CODOGNÃ",
+      "prov": "TV",
+      "lat": 45.866125,
+      "lon": 12.443334,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.119,
+        "Gasolio_self": 2.119
+      },
+      "dist": 7.7
     },
     {
       "id": 48343,
@@ -232,23 +266,6 @@
         "Gasolio_self": 2.129
       },
       "dist": 10.93
-    },
-    {
-      "id": 58636,
-      "bandiera": "Loro",
-      "nome": "LORO F.LLI SPA - CODOGNE'",
-      "indirizzo": "ROMA 165 31013",
-      "comune": "CODOGNÃ",
-      "prov": "TV",
-      "lat": 45.866125,
-      "lon": 12.443334,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.129,
-        "Gasolio_self": 2.129
-      },
-      "dist": 7.7
     },
     {
       "id": 6491,
@@ -400,6 +417,25 @@
       "dist": 15.17
     },
     {
+      "id": 8893,
+      "bandiera": "Esso",
+      "nome": "ESSO",
+      "indirizzo": "VIA DANTE ALIGHIERI 95 31027, SPRESIANO (TV)  31027",
+      "comune": "SPRESIANO",
+      "prov": "TV",
+      "lat": 45.774028,
+      "lon": 12.256061,
+      "prezzi": {
+        "Benzina_serv": 2.059,
+        "Benzina_self": 1.859,
+        "Gasolio_serv": 2.329,
+        "Gasolio_self": 2.129,
+        "Gasolio Premium_serv": 2.449,
+        "Gasolio Premium_self": 2.249
+      },
+      "dist": 10.45
+    },
+    {
       "id": 6490,
       "bandiera": "Q8",
       "nome": "TREVISO V.LE FELISSENT 104",
@@ -456,23 +492,6 @@
         "Gasolio speciale_self": 2.258
       },
       "dist": 15.94
-    },
-    {
-      "id": 10848,
-      "bandiera": "Energyca",
-      "nome": "STAZIONE DI SERVIZIO ENERGYCA",
-      "indirizzo": "VIALE VENEZIA 28 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.874102,
-      "lon": 12.281546,
-      "prezzi": {
-        "Benzina_serv": 1.868,
-        "Benzina_self": 1.868,
-        "Gasolio_serv": 2.138,
-        "Gasolio_self": 2.138
-      },
-      "dist": 6.5
     },
     {
       "id": 56060,
@@ -599,6 +618,21 @@
       "dist": 7.31
     },
     {
+      "id": 60864,
+      "bandiera": "Retitalia",
+      "nome": "RETITALIA 80104 - GAIARINE",
+      "indirizzo": "Via Vizza 3/A 31018",
+      "comune": "GAIARINE",
+      "prov": "TV",
+      "lat": 45.882575,
+      "lon": 12.487321,
+      "prezzi": {
+        "Benzina_self": 1.859,
+        "Gasolio_self": 2.139
+      },
+      "dist": 11.55
+    },
+    {
       "id": 32454,
       "bandiera": "Tamoil",
       "nome": "STAZ. SERVIZIO REPSOL",
@@ -723,25 +757,6 @@
         "Gasolio_self": 2.139
       },
       "dist": 3.67
-    },
-    {
-      "id": 8893,
-      "bandiera": "Esso",
-      "nome": "ESSO",
-      "indirizzo": "VIA DANTE ALIGHIERI 95 31027, SPRESIANO (TV)  31027",
-      "comune": "SPRESIANO",
-      "prov": "TV",
-      "lat": 45.774028,
-      "lon": 12.256061,
-      "prezzi": {
-        "Benzina_serv": 2.059,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.339,
-        "Gasolio_self": 2.139,
-        "Gasolio Premium_serv": 2.459,
-        "Gasolio Premium_self": 2.259
-      },
-      "dist": 10.45
     },
     {
       "id": 9880,
@@ -1082,21 +1097,6 @@
         "Gasolio_self": 2.149
       },
       "dist": 13.83
-    },
-    {
-      "id": 60864,
-      "bandiera": "Retitalia",
-      "nome": "RETITALIA 80104 - GAIARINE",
-      "indirizzo": "Via Vizza 3/A 31018",
-      "comune": "GAIARINE",
-      "prov": "TV",
-      "lat": 45.882575,
-      "lon": 12.487321,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.149
-      },
-      "dist": 11.55
     },
     {
       "id": 31530,
@@ -1600,6 +1600,22 @@
         "HVO_self": 2.129
       },
       "dist": 17.42
+    },
+    {
+      "id": 37407,
+      "bandiera": "Esso",
+      "nome": "Esso",
+      "indirizzo": "VIALE EUROPA 118 31020",
+      "comune": "SAN FIOR",
+      "prov": "TV",
+      "lat": 45.922519,
+      "lon": 12.36362,
+      "prezzi": {
+        "Benzina_self": 1.889,
+        "Gasolio_self": 2.159,
+        "Gasolio Premium_self": 2.309
+      },
+      "dist": 9.13
     },
     {
       "id": 52516,
@@ -2214,8 +2230,8 @@
       "lat": 45.740234,
       "lon": 12.291215,
       "prezzi": {
-        "Benzina_serv": 2.049,
-        "Benzina_self": 1.899,
+        "Benzina_serv": 2.029,
+        "Benzina_self": 1.879,
         "Gasolio_serv": 2.319,
         "Gasolio_self": 2.169,
         "GPL_serv": 0.859,
@@ -2265,22 +2281,6 @@
         "Supreme Diesel_self": 2.299
       },
       "dist": 13.55
-    },
-    {
-      "id": 37407,
-      "bandiera": "Esso",
-      "nome": "Esso",
-      "indirizzo": "VIALE EUROPA 118 31020",
-      "comune": "SAN FIOR",
-      "prov": "TV",
-      "lat": 45.922519,
-      "lon": 12.36362,
-      "prezzi": {
-        "Benzina_self": 1.889,
-        "Gasolio_self": 2.169,
-        "Gasolio Premium_self": 2.309
-      },
-      "dist": 9.13
     },
     {
       "id": 21123,
