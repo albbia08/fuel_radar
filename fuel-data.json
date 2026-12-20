@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T14:37:33.239630+00:00",
+  "aggiornato": "2026-12-20T14:48:43.987980+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -19,10 +19,25 @@
       "prezzi": {
         "Benzina_serv": 1.825,
         "Benzina_self": 1.825,
-        "Gasolio_serv": 2.077,
-        "Gasolio_self": 2.077
+        "Gasolio_serv": 2.075,
+        "Gasolio_self": 2.075
       },
       "dist": 16.6
+    },
+    {
+      "id": 36186,
+      "bandiera": "GNP",
+      "nome": "GNP PONTE DI PIAVE",
+      "indirizzo": "VIA JESOLO 20 31047, PONTE DI PIAVE (TV) 20 31047",
+      "comune": "PONTE DI PIAVE",
+      "prov": "TV",
+      "lat": 45.712734,
+      "lon": 12.464432,
+      "prezzi": {
+        "Benzina_self": 1.827,
+        "Gasolio_self": 2.077
+      },
+      "dist": 16.76
     },
     {
       "id": 48343,
@@ -57,21 +72,6 @@
       "dist": 17.38
     },
     {
-      "id": 36186,
-      "bandiera": "GNP",
-      "nome": "GNP PONTE DI PIAVE",
-      "indirizzo": "VIA JESOLO 20 31047, PONTE DI PIAVE (TV) 20 31047",
-      "comune": "PONTE DI PIAVE",
-      "prov": "TV",
-      "lat": 45.712734,
-      "lon": 12.464432,
-      "prezzi": {
-        "Benzina_self": 1.827,
-        "Gasolio_self": 2.087
-      },
-      "dist": 16.76
-    },
-    {
       "id": 12084,
       "bandiera": "Api-Ip",
       "nome": "PONTE DI PIAVE",
@@ -100,6 +100,63 @@
         "Gasolio_self": 2.089
       },
       "dist": 3.67
+    },
+    {
+      "id": 8893,
+      "bandiera": "Esso",
+      "nome": "ESSO",
+      "indirizzo": "VIA DANTE ALIGHIERI 95 31027, SPRESIANO (TV)  31027",
+      "comune": "SPRESIANO",
+      "prov": "TV",
+      "lat": 45.774028,
+      "lon": 12.256061,
+      "prezzi": {
+        "Benzina_serv": 2.059,
+        "Benzina_self": 1.859,
+        "Gasolio_serv": 2.289,
+        "Gasolio_self": 2.089,
+        "Gasolio Premium_serv": 2.409,
+        "Gasolio Premium_self": 2.209
+      },
+      "dist": 10.45
+    },
+    {
+      "id": 40299,
+      "bandiera": "CARBURANTI PIAVE",
+      "nome": "CARBURANTI PIAVE   CIMETTA",
+      "indirizzo": "VIA CADORE MARE 10 31013,  CODOGNE' (TV) 10 31013",
+      "comune": "CODOGNÃ",
+      "prov": "TV",
+      "lat": 45.856159,
+      "lon": 12.418533,
+      "prezzi": {
+        "Benzina_serv": 1.925,
+        "Benzina_self": 1.825,
+        "Gasolio_serv": 2.195,
+        "Gasolio_self": 2.095,
+        "GPL_serv": 0.859,
+        "Gasolio speciale_serv": 2.489,
+        "Gasolio speciale_self": 2.389
+      },
+      "dist": 5.52
+    },
+    {
+      "id": 16401,
+      "bandiera": "Pompe Bianche",
+      "nome": "RONCO Carburanti",
+      "indirizzo": "Via Negrisia 24 31024",
+      "comune": "ORMELLE",
+      "prov": "TV",
+      "lat": 45.751568,
+      "lon": 12.414942,
+      "prezzi": {
+        "Benzina_serv": 1.827,
+        "Benzina_self": 1.827,
+        "Gasolio_serv": 2.097,
+        "Gasolio_self": 2.097,
+        "GPL_serv": 0.857
+      },
+      "dist": 11.11
     },
     {
       "id": 14603,
@@ -137,6 +194,21 @@
       "dist": 18.4
     },
     {
+      "id": 61759,
+      "bandiera": "San Marco Petroli",
+      "nome": "SMP CARBONERA",
+      "indirizzo": "Via IV Novembre 111 31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.690788,
+      "lon": 12.292548,
+      "prezzi": {
+        "Benzina_self": 1.839,
+        "Gasolio_self": 2.099
+      },
+      "dist": 17.29
+    },
+    {
       "id": 58636,
       "bandiera": "Loro",
       "nome": "LORO F.LLI SPA - CODOGNE'",
@@ -154,6 +226,45 @@
       "dist": 7.7
     },
     {
+      "id": 39656,
+      "bandiera": "Pompe Bianche",
+      "nome": "TAP",
+      "indirizzo": "via O. Bottecchia  23 31014",
+      "comune": "COLLE UMBERTO",
+      "prov": "TV",
+      "lat": 45.956807,
+      "lon": 12.360656,
+      "prezzi": {
+        "Benzina_serv": 1.829,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099,
+        "Benzina speciale_serv": 2.029,
+        "Benzina speciale_self": 2.029,
+        "Gasolio speciale_serv": 2.199,
+        "Gasolio speciale_self": 2.199
+      },
+      "dist": 12.91
+    },
+    {
+      "id": 7726,
+      "bandiera": "Esso",
+      "nome": "ESSO",
+      "indirizzo": "VIALE VENEZIA 36 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.872495,
+      "lon": 12.279491,
+      "prezzi": {
+        "Benzina_serv": 2.019,
+        "Benzina_self": 1.869,
+        "Gasolio_serv": 2.249,
+        "Gasolio_self": 2.099,
+        "Supreme Diesel_self": 2.249
+      },
+      "dist": 6.54
+    },
+    {
       "id": 6491,
       "bandiera": "Q8",
       "nome": "CORDIGNANO VIA TRIESTE IMP.Q8",
@@ -167,6 +278,23 @@
         "Gasolio_self": 2.099
       },
       "dist": 12.74
+    },
+    {
+      "id": 62492,
+      "bandiera": "Tamoil",
+      "nome": "Tocchet Moreno",
+      "indirizzo": "CRISTOFORO COLOMBO 14 31010",
+      "comune": "GODEGA DI SANT'URBANO",
+      "prov": "TV",
+      "lat": 45.930121,
+      "lon": 12.376191,
+      "prezzi": {
+        "Benzina_serv": 1.989,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.259,
+        "Gasolio_self": 2.099
+      },
+      "dist": 10.12
     },
     {
       "id": 32454,
@@ -227,6 +355,24 @@
         "DieselMax_self": 2.169
       },
       "dist": 8.58
+    },
+    {
+      "id": 54207,
+      "bandiera": "Vega",
+      "nome": "VEGA ODERZO",
+      "indirizzo": "Via Concordia 24  31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.794904,
+      "lon": 12.515861,
+      "prezzi": {
+        "Benzina_serv": 1.949,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.199,
+        "Gasolio_self": 2.099,
+        "GPL_serv": 0.859
+      },
+      "dist": 13.78
     },
     {
       "id": 60426,
@@ -318,26 +464,6 @@
       "dist": 10.93
     },
     {
-      "id": 40299,
-      "bandiera": "CARBURANTI PIAVE",
-      "nome": "CARBURANTI PIAVE   CIMETTA",
-      "indirizzo": "VIA CADORE MARE 10 31013,  CODOGNE' (TV) 10 31013",
-      "comune": "CODOGNÃ",
-      "prov": "TV",
-      "lat": 45.856159,
-      "lon": 12.418533,
-      "prezzi": {
-        "Benzina_serv": 1.929,
-        "Benzina_self": 1.829,
-        "Gasolio_serv": 2.209,
-        "Gasolio_self": 2.109,
-        "GPL_serv": 0.859,
-        "Gasolio speciale_serv": 2.489,
-        "Gasolio speciale_self": 2.389
-      },
-      "dist": 5.52
-    },
-    {
       "id": 5010,
       "bandiera": "Termoveneta srl",
       "nome": "Termoveneta srl (Cordignano)",
@@ -377,23 +503,47 @@
       "dist": 10.38
     },
     {
-      "id": 8893,
-      "bandiera": "Esso",
-      "nome": "ESSO",
-      "indirizzo": "VIA DANTE ALIGHIERI 95 31027, SPRESIANO (TV)  31027",
-      "comune": "SPRESIANO",
-      "prov": "TV",
-      "lat": 45.774028,
-      "lon": 12.256061,
+      "id": 50883,
+      "bandiera": "Bogoni",
+      "nome": "BOGONI ALFONSO & C. - S.A.S. DI BOGONI CARLO & C. (PRATA)",
+      "indirizzo": "VIA PUJA 14 33080",
+      "comune": "PRATA DI PORDENONE",
+      "prov": "PN",
+      "lat": 45.890468,
+      "lon": 12.586843,
       "prezzi": {
-        "Benzina_serv": 2.059,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.309,
-        "Gasolio_self": 2.109,
-        "Gasolio Premium_serv": 2.429,
-        "Gasolio Premium_self": 2.229
+        "Benzina_serv": 1.835,
+        "Benzina_self": 1.835,
+        "Gasolio_serv": 2.115,
+        "Gasolio_self": 2.115,
+        "Gasolio speciale_serv": 2.135,
+        "Gasolio speciale_self": 2.135,
+        "HVO_serv": 2.085,
+        "HVO_self": 2.085
       },
-      "dist": 10.45
+      "dist": 19.1
+    },
+    {
+      "id": 61518,
+      "bandiera": "Q8",
+      "nome": "Q8",
+      "indirizzo": "VIA POSTIOMA 27 31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.740234,
+      "lon": 12.291215,
+      "prezzi": {
+        "Benzina_serv": 2.075,
+        "Benzina_self": 1.865,
+        "Gasolio_serv": 2.325,
+        "Gasolio_self": 2.115,
+        "GPL_serv": 0.859,
+        "Hi-Q Diesel_serv": 2.599,
+        "Hi-Q Diesel_self": 2.499,
+        "HVO_serv": 2.325,
+        "HVO_self": 2.115
+      },
+      "dist": 12.11
     },
     {
       "id": 7486,
@@ -409,24 +559,6 @@
         "Gasolio_self": 2.115
       },
       "dist": 9.33
-    },
-    {
-      "id": 16401,
-      "bandiera": "Pompe Bianche",
-      "nome": "RONCO Carburanti",
-      "indirizzo": "Via Negrisia 24 31024",
-      "comune": "ORMELLE",
-      "prov": "TV",
-      "lat": 45.751568,
-      "lon": 12.414942,
-      "prezzi": {
-        "Benzina_serv": 1.827,
-        "Benzina_self": 1.827,
-        "Gasolio_serv": 2.117,
-        "Gasolio_self": 2.117,
-        "GPL_serv": 0.857
-      },
-      "dist": 11.11
     },
     {
       "id": 56599,
@@ -505,19 +637,70 @@
       "dist": 9.67
     },
     {
-      "id": 61759,
-      "bandiera": "San Marco Petroli",
-      "nome": "SMP CARBONERA",
-      "indirizzo": "Via IV Novembre 111 31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.690788,
-      "lon": 12.292548,
+      "id": 22355,
+      "bandiera": "Q8",
+      "nome": "BRUGNERA VIA I.SANTAROSSA 2-LOC.MARON",
+      "indirizzo": "VIA I.SANTAROSSA - LOC.MARON 2 33070",
+      "comune": "BRUGNERA",
+      "prov": "PN",
+      "lat": 45.894151,
+      "lon": 12.556471,
       "prezzi": {
         "Benzina_self": 1.849,
         "Gasolio_self": 2.119
       },
-      "dist": 17.29
+      "dist": 17.0
+    },
+    {
+      "id": 64111,
+      "bandiera": "Loro",
+      "nome": "LORO F.LLI SPA - CANEVA",
+      "indirizzo": "Via Vittorio Veneto 18  33070",
+      "comune": "CANEVA",
+      "prov": "PN",
+      "lat": 45.963792,
+      "lon": 12.43388,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.149,
+        "Gasolio_self": 2.119
+      },
+      "dist": 15.1
+    },
+    {
+      "id": 11777,
+      "bandiera": "Q8",
+      "nome": "SACILE-VIALE REPUBBLICA 49",
+      "indirizzo": "VIALE REPUBBLICA 49 33077",
+      "comune": "SACILE",
+      "prov": "PN",
+      "lat": 45.955556,
+      "lon": 12.49458,
+      "prezzi": {
+        "Benzina_self": 1.859,
+        "Gasolio_self": 2.119
+      },
+      "dist": 16.93
+    },
+    {
+      "id": 12698,
+      "bandiera": "Pompe Bianche",
+      "nome": "CARBURANTI PIAVE di Cella Christian",
+      "indirizzo": "VIA STABIUZZO 14 31010",
+      "comune": "CIMADOLMO",
+      "prov": "TV",
+      "lat": 45.774518,
+      "lon": 12.370646,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.119,
+        "Gasolio_self": 2.119,
+        "Gasolio speciale_serv": 2.239,
+        "Gasolio speciale_self": 2.239
+      },
+      "dist": 7.54
     },
     {
       "id": 6487,
@@ -550,22 +733,20 @@
       "dist": 6.47
     },
     {
-      "id": 7726,
+      "id": 12464,
       "bandiera": "Esso",
-      "nome": "ESSO",
-      "indirizzo": "VIALE VENEZIA 36 31015",
+      "nome": "M.C. S.a.s.",
+      "indirizzo": "VIALE ITALIA 327 31015, CONEGLIANO (TV) 327 31015",
       "comune": "CONEGLIANO",
       "prov": "TV",
-      "lat": 45.872495,
-      "lon": 12.279491,
+      "lat": 45.88683,
+      "lon": 12.320259,
       "prezzi": {
-        "Benzina_serv": 2.019,
-        "Benzina_self": 1.869,
-        "Gasolio_serv": 2.269,
+        "Benzina_self": 1.879,
         "Gasolio_self": 2.119,
-        "Supreme Diesel_self": 2.269
+        "Supreme Diesel_self": 2.239
       },
-      "dist": 6.54
+      "dist": 5.62
     },
     {
       "id": 61704,
@@ -618,21 +799,26 @@
       "dist": 11.55
     },
     {
-      "id": 62492,
-      "bandiera": "Tamoil",
-      "nome": "Tocchet Moreno",
-      "indirizzo": "CRISTOFORO COLOMBO 14 31010",
-      "comune": "GODEGA DI SANT'URBANO",
+      "id": 48562,
+      "bandiera": "Q8",
+      "nome": "Stazione di servizio Simor",
+      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
+      "comune": "GIAVERA DEL MONTELLO",
       "prov": "TV",
-      "lat": 45.930121,
-      "lon": 12.376191,
+      "lat": 45.791549,
+      "lon": 12.158491,
       "prezzi": {
-        "Benzina_serv": 1.989,
-        "Benzina_self": 1.829,
-        "Gasolio_serv": 2.279,
-        "Gasolio_self": 2.119
+        "Benzina_serv": 2.069,
+        "Benzina_self": 1.859,
+        "Gasolio_serv": 2.329,
+        "Gasolio_self": 2.119,
+        "GPL_serv": 0.859,
+        "Hi-Q Diesel_serv": 2.709,
+        "Hi-Q Diesel_self": 2.499,
+        "HiQ Perform+_serv": 2.489,
+        "HiQ Perform+_self": 2.279
       },
-      "dist": 10.12
+      "dist": 15.87
     },
     {
       "id": 7281,
@@ -649,6 +835,21 @@
         "GPL_serv": 0.859
       },
       "dist": 13.93
+    },
+    {
+      "id": 6485,
+      "bandiera": "Q8",
+      "nome": "MOTTA DI LIVENZA S.S. 53 POSTUMIA KM 94+707",
+      "indirizzo": "S.S. 53 POSTUMIA KM 94+707 SNC 31050",
+      "comune": "MOTTA DI LIVENZA",
+      "prov": "TV",
+      "lat": 45.782366,
+      "lon": 12.583916,
+      "prezzi": {
+        "Benzina_self": 1.849,
+        "Gasolio_self": 2.119
+      },
+      "dist": 19.21
     },
     {
       "id": 6492,
@@ -682,22 +883,23 @@
       "dist": 12.94
     },
     {
-      "id": 54207,
-      "bandiera": "Vega",
-      "nome": "VEGA ODERZO",
-      "indirizzo": "Via Concordia 24  31046",
-      "comune": "ODERZO",
+      "id": 30464,
+      "bandiera": "Esso",
+      "nome": "TORMENA NICOLA Pieve di Soligo",
+      "indirizzo": "VIA CHISINI 123 31053",
+      "comune": "PIEVE DI SOLIGO",
       "prov": "TV",
-      "lat": 45.794904,
-      "lon": 12.515861,
+      "lat": 45.895387,
+      "lon": 12.177712,
       "prezzi": {
-        "Benzina_serv": 1.959,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.219,
+        "Benzina_serv": 1.879,
+        "Benzina_self": 1.879,
+        "Gasolio_serv": 2.119,
         "Gasolio_self": 2.119,
-        "GPL_serv": 0.859
+        "Supreme Diesel_serv": 2.289,
+        "Supreme Diesel_self": 2.289
       },
-      "dist": 13.78
+      "dist": 14.7
     },
     {
       "id": 53529,
@@ -714,6 +916,27 @@
         "HVO_self": 2.089
       },
       "dist": 17.42
+    },
+    {
+      "id": 56567,
+      "bandiera": "Shell",
+      "nome": "AREA DI SERVIO SHELL DI URBAN GIANNI",
+      "indirizzo": "POSTUMIA EST 5 31048",
+      "comune": "SAN BIAGIO DI CALLALTA",
+      "prov": "TV",
+      "lat": 45.689238,
+      "lon": 12.392237,
+      "prezzi": {
+        "Benzina_serv": 2.029,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.309,
+        "Gasolio_self": 2.119,
+        "Benzina Shell V Power_serv": 2.139,
+        "Benzina Shell V Power_self": 2.089,
+        "Diesel Shell V Power_serv": 2.419,
+        "Diesel Shell V Power_self": 2.369
+      },
+      "dist": 17.17
     },
     {
       "id": 39517,
@@ -792,6 +1015,21 @@
       "dist": 18.85
     },
     {
+      "id": 6490,
+      "bandiera": "Q8",
+      "nome": "TREVISO V.LE FELISSENT 104",
+      "indirizzo": "V.LE FELISSENT 104 31100",
+      "comune": "TREVISO",
+      "prov": "TV",
+      "lat": 45.697624,
+      "lon": 12.25926,
+      "prezzi": {
+        "Benzina_self": 1.844,
+        "Gasolio_self": 2.119
+      },
+      "dist": 17.44
+    },
+    {
       "id": 63354,
       "bandiera": "Costantin",
       "nome": "COSTANTIN SACILE",
@@ -809,40 +1047,25 @@
       "dist": 18.08
     },
     {
-      "id": 6490,
-      "bandiera": "Q8",
-      "nome": "TREVISO V.LE FELISSENT 104",
-      "indirizzo": "V.LE FELISSENT 104 31100",
-      "comune": "TREVISO",
+      "id": 43950,
+      "bandiera": "Costantin",
+      "nome": "COSTANTIN VAZZOLA",
+      "indirizzo": "Via Piave  14 31028",
+      "comune": "VAZZOLA",
       "prov": "TV",
-      "lat": 45.697624,
-      "lon": 12.25926,
+      "lat": 45.811813,
+      "lon": 12.348444,
       "prezzi": {
-        "Benzina_self": 1.844,
-        "Gasolio_self": 2.124
+        "Benzina_serv": 1.84,
+        "Benzina_self": 1.84,
+        "Gasolio_serv": 2.12,
+        "Gasolio_self": 2.12,
+        "Benzina speciale_serv": 2.04,
+        "Benzina speciale_self": 2.04,
+        "HVO100_serv": 2.12,
+        "HVO100_self": 2.12
       },
-      "dist": 17.44
-    },
-    {
-      "id": 50883,
-      "bandiera": "Bogoni",
-      "nome": "BOGONI ALFONSO & C. - S.A.S. DI BOGONI CARLO & C. (PRATA)",
-      "indirizzo": "VIA PUJA 14 33080",
-      "comune": "PRATA DI PORDENONE",
-      "prov": "PN",
-      "lat": 45.890468,
-      "lon": 12.586843,
-      "prezzi": {
-        "Benzina_serv": 1.845,
-        "Benzina_self": 1.845,
-        "Gasolio_serv": 2.125,
-        "Gasolio_self": 2.125,
-        "Gasolio speciale_serv": 2.135,
-        "Gasolio speciale_self": 2.135,
-        "HVO_serv": 2.105,
-        "HVO_self": 2.105
-      },
-      "dist": 19.1
+      "dist": 3.24
     },
     {
       "id": 63501,
@@ -929,29 +1152,14 @@
       "lat": 45.909696,
       "lon": 12.276129,
       "prezzi": {
-        "Benzina_serv": 1.878,
-        "Benzina_self": 1.878,
+        "Benzina_serv": 1.858,
+        "Benzina_self": 1.858,
         "Gasolio_serv": 2.128,
         "Gasolio_self": 2.128,
-        "Gasolio speciale_serv": 2.298,
-        "Gasolio speciale_self": 2.298
+        "Gasolio speciale_serv": 2.258,
+        "Gasolio speciale_self": 2.258
       },
       "dist": 9.58
-    },
-    {
-      "id": 22355,
-      "bandiera": "Q8",
-      "nome": "BRUGNERA VIA I.SANTAROSSA 2-LOC.MARON",
-      "indirizzo": "VIA I.SANTAROSSA - LOC.MARON 2 33070",
-      "comune": "BRUGNERA",
-      "prov": "PN",
-      "lat": 45.894151,
-      "lon": 12.556471,
-      "prezzi": {
-        "Benzina_self": 1.849,
-        "Gasolio_self": 2.129
-      },
-      "dist": 17.0
     },
     {
       "id": 5023,
@@ -971,40 +1179,58 @@
       "dist": 18.22
     },
     {
-      "id": 11777,
+      "id": 50985,
+      "bandiera": "Api-Ip",
+      "nome": "F.LLI ROSOLEN S.N.C.",
+      "indirizzo": "VIA ODERZO 13 33080",
+      "comune": "PRATA DI PORDENONE",
+      "prov": "PN",
+      "lat": 45.870867,
+      "lon": 12.563396,
+      "prezzi": {
+        "Benzina_serv": 2.029,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.319,
+        "Gasolio_self": 2.129,
+        "GPL_serv": 0.849
+      },
+      "dist": 16.81
+    },
+    {
+      "id": 11771,
       "bandiera": "Q8",
-      "nome": "SACILE-VIALE REPUBBLICA 49",
-      "indirizzo": "VIALE REPUBBLICA 49 33077",
+      "nome": "SACILE-VIALE DELLA REPUBBLICA 36",
+      "indirizzo": "VIALE DELLA REPUBBLICA 36 33077",
       "comune": "SACILE",
       "prov": "PN",
-      "lat": 45.955556,
-      "lon": 12.49458,
+      "lat": 45.959421,
+      "lon": 12.502467,
       "prezzi": {
         "Benzina_self": 1.869,
         "Gasolio_self": 2.129
       },
-      "dist": 16.93
+      "dist": 17.65
     },
     {
-      "id": 39656,
-      "bandiera": "Pompe Bianche",
-      "nome": "TAP",
-      "indirizzo": "via O. Bottecchia  23 31014",
-      "comune": "COLLE UMBERTO",
+      "id": 18073,
+      "bandiera": "Agip Eni",
+      "nome": "distributore eni di daniel valter",
+      "indirizzo": "MOLINETTO 52/A 31030",
+      "comune": "BREDA DI PIAVE",
       "prov": "TV",
-      "lat": 45.956807,
-      "lon": 12.360656,
+      "lat": 45.729997,
+      "lon": 12.391556,
       "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.129,
+        "Benzina_serv": 2.068,
+        "Benzina_self": 1.869,
+        "Gasolio_serv": 2.328,
         "Gasolio_self": 2.129,
-        "Benzina speciale_serv": 2.189,
-        "Benzina speciale_self": 2.189,
-        "Gasolio speciale_serv": 2.288,
-        "Gasolio speciale_self": 2.288
+        "Blue Super_serv": 2.489,
+        "Blue Super_self": 2.29,
+        "Blue Diesel_serv": 2.439,
+        "Blue Diesel_self": 2.24
       },
-      "dist": 12.91
+      "dist": 12.73
     },
     {
       "id": 11897,
@@ -1091,21 +1317,6 @@
       "dist": 1.22
     },
     {
-      "id": 6485,
-      "bandiera": "Q8",
-      "nome": "MOTTA DI LIVENZA S.S. 53 POSTUMIA KM 94+707",
-      "indirizzo": "S.S. 53 POSTUMIA KM 94+707 SNC 31050",
-      "comune": "MOTTA DI LIVENZA",
-      "prov": "TV",
-      "lat": 45.782366,
-      "lon": 12.583916,
-      "prezzi": {
-        "Benzina_self": 1.849,
-        "Gasolio_self": 2.129
-      },
-      "dist": 19.21
-    },
-    {
       "id": 42368,
       "bandiera": "Noaloil",
       "nome": "NOALOIL PV13 Negrisia",
@@ -1136,27 +1347,6 @@
         "Gasolio speciale_self": 2.199
       },
       "dist": 14.42
-    },
-    {
-      "id": 56567,
-      "bandiera": "Shell",
-      "nome": "AREA DI SERVIO SHELL DI URBAN GIANNI",
-      "indirizzo": "POSTUMIA EST 5 31048",
-      "comune": "SAN BIAGIO DI CALLALTA",
-      "prov": "TV",
-      "lat": 45.689238,
-      "lon": 12.392237,
-      "prezzi": {
-        "Benzina_serv": 2.029,
-        "Benzina_self": 1.839,
-        "Gasolio_serv": 2.319,
-        "Gasolio_self": 2.129,
-        "Benzina Shell V Power_serv": 2.139,
-        "Benzina Shell V Power_self": 2.089,
-        "Diesel Shell V Power_serv": 2.429,
-        "Diesel Shell V Power_self": 2.379
-      },
-      "dist": 17.17
     },
     {
       "id": 52516,
@@ -1288,6 +1478,21 @@
       "dist": 3.88
     },
     {
+      "id": 62637,
+      "bandiera": "Q8",
+      "nome": "VILLORBA VIA ROMA 130",
+      "indirizzo": "Via Roma 130  31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.767657,
+      "lon": 12.240591,
+      "prezzi": {
+        "Benzina_self": 1.869,
+        "Gasolio_self": 2.129
+      },
+      "dist": 11.8
+    },
+    {
       "id": 56574,
       "bandiera": "Esso",
       "nome": "04813 ESSO VITTORIO VENETO",
@@ -1301,6 +1506,68 @@
         "Gasolio_self": 2.129
       },
       "dist": 15.02
+    },
+    {
+      "id": 44609,
+      "bandiera": "Agip Eni",
+      "nome": "ENI SACILE",
+      "indirizzo": "PEDRADA 9 33077",
+      "comune": "SACILE",
+      "prov": "PN",
+      "lat": 45.968102,
+      "lon": 12.51758,
+      "prezzi": {
+        "Benzina_self": 1.87,
+        "Gasolio_self": 2.13
+      },
+      "dist": 19.15
+    },
+    {
+      "id": 28539,
+      "bandiera": "Costantin",
+      "nome": "COSTANTIN - CARBONERA",
+      "indirizzo": "via postioma   31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.740032,
+      "lon": 12.292905,
+      "prezzi": {
+        "Benzina_self": 1.85,
+        "Gasolio_self": 2.13,
+        "Benzina speciale_self": 2.05,
+        "HVO100_self": 2.13
+      },
+      "dist": 12.08
+    },
+    {
+      "id": 60981,
+      "bandiera": "Agip Eni",
+      "nome": "ENI 13642 CONEGLIANO",
+      "indirizzo": "SS51 via menare' 181",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.939729,
+      "lon": 12.322038,
+      "prezzi": {
+        "Benzina_self": 1.87,
+        "Gasolio_self": 2.13
+      },
+      "dist": 11.21
+    },
+    {
+      "id": 48378,
+      "bandiera": "Agip Eni",
+      "nome": "13616 - ENI MEDUNA DI LIVENZA",
+      "indirizzo": "VIA ROMA 75 31040",
+      "comune": "MEDUNA DI LIVENZA",
+      "prov": "TV",
+      "lat": 45.819159,
+      "lon": 12.601154,
+      "prezzi": {
+        "Benzina_self": 1.87,
+        "Gasolio_self": 2.13
+      },
+      "dist": 19.56
     },
     {
       "id": 29332,
@@ -1348,9 +1615,9 @@
       "lat": 45.96709,
       "lon": 12.318058,
       "prezzi": {
-        "Benzina_serv": 2.09,
+        "Benzina_serv": 2.08,
         "Benzina_self": 1.87,
-        "Gasolio_serv": 2.35,
+        "Gasolio_serv": 2.34,
         "Gasolio_self": 2.13,
         "Metano_serv": 1.912,
         "Blue Diesel_self": 2.23,
@@ -1391,6 +1658,43 @@
       "dist": 14.68
     },
     {
+      "id": 4604,
+      "bandiera": "Agip Eni",
+      "nome": "ENI",
+      "indirizzo": "via nazionale  1 31020",
+      "comune": "SAN FIOR",
+      "prov": "TV",
+      "lat": 45.916114,
+      "lon": 12.350289,
+      "prezzi": {
+        "Benzina_serv": 2.095,
+        "Benzina_self": 1.875,
+        "Gasolio_serv": 2.355,
+        "Gasolio_self": 2.135,
+        "GPL_serv": 0.826,
+        "Blue Diesel_serv": 2.455,
+        "Blue Diesel_self": 2.235,
+        "HVOlution_self": 2.135
+      },
+      "dist": 8.36
+    },
+    {
+      "id": 21052,
+      "bandiera": "Agip Eni",
+      "nome": "Eni",
+      "indirizzo": "MADONNA DI LORETO 59 Y 31020",
+      "comune": "TARZO",
+      "prov": "TV",
+      "lat": 45.94016,
+      "lon": 12.243305,
+      "prezzi": {
+        "Benzina_self": 1.875,
+        "Gasolio_self": 2.135,
+        "Blue Diesel_self": 2.235
+      },
+      "dist": 13.82
+    },
+    {
       "id": 34170,
       "bandiera": "Sia fuel",
       "nome": "Sia Fuel Villorba",
@@ -1429,81 +1733,21 @@
       "dist": 14.11
     },
     {
-      "id": 11771,
-      "bandiera": "Q8",
-      "nome": "SACILE-VIALE DELLA REPUBBLICA 36",
-      "indirizzo": "VIALE DELLA REPUBBLICA 36 33077",
-      "comune": "SACILE",
-      "prov": "PN",
-      "lat": 45.959421,
-      "lon": 12.502467,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.139
-      },
-      "dist": 17.65
-    },
-    {
-      "id": 18073,
-      "bandiera": "Agip Eni",
-      "nome": "distributore eni di daniel valter",
-      "indirizzo": "MOLINETTO 52/A 31030",
-      "comune": "BREDA DI PIAVE",
+      "id": 13190,
+      "bandiera": "Energyca",
+      "nome": "sandro dal cin",
+      "indirizzo": "VIA CESARE BATTISTI 9 31026",
+      "comune": "SARMEDE",
       "prov": "TV",
-      "lat": 45.729997,
-      "lon": 12.391556,
+      "lat": 45.978221,
+      "lon": 12.385236,
       "prezzi": {
-        "Benzina_serv": 2.078,
-        "Benzina_self": 1.879,
-        "Gasolio_serv": 2.338,
-        "Gasolio_self": 2.139,
-        "Blue Super_serv": 2.489,
-        "Blue Super_self": 2.29,
-        "Blue Diesel_serv": 2.439,
-        "Blue Diesel_self": 2.24
+        "Benzina_serv": 1.868,
+        "Benzina_self": 1.868,
+        "Gasolio_serv": 2.138,
+        "Gasolio_self": 2.138
       },
-      "dist": 12.73
-    },
-    {
-      "id": 61518,
-      "bandiera": "Q8",
-      "nome": "Q8",
-      "indirizzo": "VIA POSTIOMA 27 31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.740234,
-      "lon": 12.291215,
-      "prezzi": {
-        "Benzina_serv": 2.029,
-        "Benzina_self": 1.879,
-        "Gasolio_serv": 2.289,
-        "Gasolio_self": 2.139,
-        "GPL_serv": 0.859,
-        "Hi-Q Diesel_serv": 2.599,
-        "Hi-Q Diesel_self": 2.499,
-        "HVO_serv": 2.279,
-        "HVO_self": 2.129
-      },
-      "dist": 12.11
-    },
-    {
-      "id": 12698,
-      "bandiera": "Pompe Bianche",
-      "nome": "CARBURANTI PIAVE di Cella Christian",
-      "indirizzo": "VIA STABIUZZO 14 31010",
-      "comune": "CIMADOLMO",
-      "prov": "TV",
-      "lat": 45.774518,
-      "lon": 12.370646,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.139,
-        "Gasolio_self": 2.139,
-        "Gasolio speciale_serv": 2.239,
-        "Gasolio speciale_self": 2.239
-      },
-      "dist": 7.54
+      "dist": 15.5
     },
     {
       "id": 53443,
@@ -1541,28 +1785,6 @@
       "dist": 13.83
     },
     {
-      "id": 48562,
-      "bandiera": "Q8",
-      "nome": "Stazione di servizio Simor",
-      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
-      "comune": "GIAVERA DEL MONTELLO",
-      "prov": "TV",
-      "lat": 45.791549,
-      "lon": 12.158491,
-      "prezzi": {
-        "Benzina_serv": 2.079,
-        "Benzina_self": 1.869,
-        "Gasolio_serv": 2.349,
-        "Gasolio_self": 2.139,
-        "GPL_serv": 0.859,
-        "Hi-Q Diesel_serv": 2.709,
-        "Hi-Q Diesel_self": 2.499,
-        "HiQ Perform+_serv": 2.489,
-        "HiQ Perform+_self": 2.279
-      },
-      "dist": 15.87
-    },
-    {
       "id": 43619,
       "bandiera": "Pompe Bianche",
       "nome": "DA OIL - MASERADA",
@@ -1595,6 +1817,26 @@
         "REHVO_self": 2.124
       },
       "dist": 11.1
+    },
+    {
+      "id": 55024,
+      "bandiera": "Esso",
+      "nome": "ESSO",
+      "indirizzo": "Via Postumia II Tronco 28  31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.762862,
+      "lon": 12.485524,
+      "prezzi": {
+        "Benzina_serv": 1.899,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.139,
+        "Gasolio_self": 2.139,
+        "GPL_serv": 0.849,
+        "Supreme Diesel_serv": 2.269,
+        "Supreme Diesel_self": 2.269
+      },
+      "dist": 13.58
     },
     {
       "id": 37407,
@@ -1711,21 +1953,6 @@
       "dist": 14.44
     },
     {
-      "id": 62637,
-      "bandiera": "Q8",
-      "nome": "VILLORBA VIA ROMA 130",
-      "indirizzo": "Via Roma 130  31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.767657,
-      "lon": 12.240591,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.139
-      },
-      "dist": 11.8
-    },
-    {
       "id": 58264,
       "bandiera": "Agip Eni",
       "nome": "STAZIONE DI SERVIZIO ENI",
@@ -1789,53 +2016,6 @@
       "dist": 18.21
     },
     {
-      "id": 44609,
-      "bandiera": "Agip Eni",
-      "nome": "ENI SACILE",
-      "indirizzo": "PEDRADA 9 33077",
-      "comune": "SACILE",
-      "prov": "PN",
-      "lat": 45.968102,
-      "lon": 12.51758,
-      "prezzi": {
-        "Benzina_self": 1.88,
-        "Gasolio_self": 2.14
-      },
-      "dist": 19.15
-    },
-    {
-      "id": 28539,
-      "bandiera": "Costantin",
-      "nome": "COSTANTIN - CARBONERA",
-      "indirizzo": "via postioma   31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.740032,
-      "lon": 12.292905,
-      "prezzi": {
-        "Benzina_self": 1.86,
-        "Gasolio_self": 2.14,
-        "Benzina speciale_self": 2.06,
-        "HVO100_self": 2.14
-      },
-      "dist": 12.08
-    },
-    {
-      "id": 60981,
-      "bandiera": "Agip Eni",
-      "nome": "ENI 13642 CONEGLIANO",
-      "indirizzo": "SS51 via menare' 181",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.939729,
-      "lon": 12.322038,
-      "prezzi": {
-        "Benzina_self": 1.88,
-        "Gasolio_self": 2.14
-      },
-      "dist": 11.21
-    },
-    {
       "id": 48451,
       "bandiera": "Agip Eni",
       "nome": "ENI GODEGA DI SANT'URBANO (13590)",
@@ -1854,21 +2034,6 @@
         "Blue Diesel_self": 2.24
       },
       "dist": 9.88
-    },
-    {
-      "id": 48378,
-      "bandiera": "Agip Eni",
-      "nome": "13616 - ENI MEDUNA DI LIVENZA",
-      "indirizzo": "VIA ROMA 75 31040",
-      "comune": "MEDUNA DI LIVENZA",
-      "prov": "TV",
-      "lat": 45.819159,
-      "lon": 12.601154,
-      "prezzi": {
-        "Benzina_self": 1.88,
-        "Gasolio_self": 2.14
-      },
-      "dist": 19.56
     },
     {
       "id": 22484,
@@ -1941,27 +2106,6 @@
         "Gasolio_self": 2.14
       },
       "dist": 18.57
-    },
-    {
-      "id": 43950,
-      "bandiera": "Costantin",
-      "nome": "COSTANTIN VAZZOLA",
-      "indirizzo": "Via Piave  14 31028",
-      "comune": "VAZZOLA",
-      "prov": "TV",
-      "lat": 45.811813,
-      "lon": 12.348444,
-      "prezzi": {
-        "Benzina_serv": 1.85,
-        "Benzina_self": 1.85,
-        "Gasolio_serv": 2.14,
-        "Gasolio_self": 2.14,
-        "Benzina speciale_serv": 2.05,
-        "Benzina speciale_self": 2.05,
-        "HVO100_serv": 2.14,
-        "HVO100_self": 2.14
-      },
-      "dist": 3.24
     },
     {
       "id": 21064,
@@ -2119,78 +2263,6 @@
       "dist": 17.68
     },
     {
-      "id": 4604,
-      "bandiera": "Agip Eni",
-      "nome": "ENI",
-      "indirizzo": "via nazionale  1 31020",
-      "comune": "SAN FIOR",
-      "prov": "TV",
-      "lat": 45.916114,
-      "lon": 12.350289,
-      "prezzi": {
-        "Benzina_serv": 2.105,
-        "Benzina_self": 1.885,
-        "Gasolio_serv": 2.365,
-        "Gasolio_self": 2.145,
-        "GPL_serv": 0.826,
-        "Blue Diesel_serv": 2.465,
-        "Blue Diesel_self": 2.245,
-        "HVOlution_self": 2.145
-      },
-      "dist": 8.36
-    },
-    {
-      "id": 64111,
-      "bandiera": "Loro",
-      "nome": "LORO F.LLI SPA - CANEVA",
-      "indirizzo": "Via Vittorio Veneto 18  33070",
-      "comune": "CANEVA",
-      "prov": "PN",
-      "lat": 45.963792,
-      "lon": 12.43388,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.149,
-        "Gasolio_self": 2.149
-      },
-      "dist": 15.1
-    },
-    {
-      "id": 50985,
-      "bandiera": "Api-Ip",
-      "nome": "F.LLI ROSOLEN S.N.C.",
-      "indirizzo": "VIA ODERZO 13 33080",
-      "comune": "PRATA DI PORDENONE",
-      "prov": "PN",
-      "lat": 45.870867,
-      "lon": 12.563396,
-      "prezzi": {
-        "Benzina_serv": 2.049,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.339,
-        "Gasolio_self": 2.149,
-        "GPL_serv": 0.849
-      },
-      "dist": 16.81
-    },
-    {
-      "id": 12464,
-      "bandiera": "Esso",
-      "nome": "M.C. S.a.s.",
-      "indirizzo": "VIALE ITALIA 327 31015, CONEGLIANO (TV) 327 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.88683,
-      "lon": 12.320259,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.149,
-        "Supreme Diesel_self": 2.269
-      },
-      "dist": 5.62
-    },
-    {
       "id": 30038,
       "bandiera": "San Marco Petroli",
       "nome": "BERTOLI SAS - TAP/SMP",
@@ -2220,6 +2292,23 @@
         "Gasolio_self": 2.149
       },
       "dist": 16.99
+    },
+    {
+      "id": 20215,
+      "bandiera": "Energyca",
+      "nome": "ENERGYCA",
+      "indirizzo": "VIA G. MARCONI 18 31020",
+      "comune": "SERNAGLIA DELLA BATTAGLIA",
+      "prov": "TV",
+      "lat": 45.868764,
+      "lon": 12.127822,
+      "prezzi": {
+        "Benzina_serv": 1.878,
+        "Benzina_self": 1.878,
+        "Gasolio_serv": 2.158,
+        "Gasolio_self": 2.158
+      },
+      "dist": 17.54
     },
     {
       "id": 24883,
@@ -2290,25 +2379,6 @@
       "dist": 8.5
     },
     {
-      "id": 30464,
-      "bandiera": "Esso",
-      "nome": "TORMENA NICOLA Pieve di Soligo",
-      "indirizzo": "VIA CHISINI 123 31053",
-      "comune": "PIEVE DI SOLIGO",
-      "prov": "TV",
-      "lat": 45.895387,
-      "lon": 12.177712,
-      "prezzi": {
-        "Benzina_serv": 1.879,
-        "Benzina_self": 1.879,
-        "Gasolio_serv": 2.159,
-        "Gasolio_self": 2.159,
-        "Supreme Diesel_serv": 2.339,
-        "Supreme Diesel_self": 2.339
-      },
-      "dist": 14.7
-    },
-    {
       "id": 55728,
       "bandiera": "Costantin",
       "nome": "COSTANTIN GODEGA",
@@ -2325,8 +2395,8 @@
         "GPL_serv": 0.859,
         "Benzina speciale_serv": 2.18,
         "Benzina speciale_self": 2.08,
-        "HVO100_serv": 2.24,
-        "HVO100_self": 2.14
+        "HVO100_serv": 2.19,
+        "HVO100_self": 2.09
       },
       "dist": 7.32
     },
@@ -2348,22 +2418,6 @@
         "Blue Diesel_self": 2.26
       },
       "dist": 14.7
-    },
-    {
-      "id": 21052,
-      "bandiera": "Agip Eni",
-      "nome": "Eni",
-      "indirizzo": "MADONNA DI LORETO 59 Y 31020",
-      "comune": "TARZO",
-      "prov": "TV",
-      "lat": 45.94016,
-      "lon": 12.243305,
-      "prezzi": {
-        "Benzina_self": 1.885,
-        "Gasolio_self": 2.165,
-        "Blue Diesel_self": 2.265
-      },
-      "dist": 13.82
     },
     {
       "id": 62772,
@@ -2395,26 +2449,6 @@
         "Gasolio_self": 2.168
       },
       "dist": 17.54
-    },
-    {
-      "id": 55024,
-      "bandiera": "Esso",
-      "nome": "ESSO",
-      "indirizzo": "Via Postumia II Tronco 28  31046",
-      "comune": "ODERZO",
-      "prov": "TV",
-      "lat": 45.762862,
-      "lon": 12.485524,
-      "prezzi": {
-        "Benzina_serv": 1.899,
-        "Benzina_self": 1.899,
-        "Gasolio_serv": 2.169,
-        "Gasolio_self": 2.169,
-        "GPL_serv": 0.849,
-        "Supreme Diesel_serv": 2.299,
-        "Supreme Diesel_self": 2.299
-      },
-      "dist": 13.58
     },
     {
       "id": 62322,
@@ -2478,8 +2512,8 @@
       "lat": 45.968802,
       "lon": 12.31481,
       "prezzi": {
-        "Benzina_serv": 2.069,
-        "Benzina_self": 1.869,
+        "Benzina_serv": 2.079,
+        "Benzina_self": 1.879,
         "Gasolio_serv": 2.369,
         "Gasolio_self": 2.169
       },
@@ -2499,40 +2533,6 @@
         "Gasolio_self": 2.178
       },
       "dist": 17.55
-    },
-    {
-      "id": 13190,
-      "bandiera": "Energyca",
-      "nome": "sandro dal cin",
-      "indirizzo": "VIA CESARE BATTISTI 9 31026",
-      "comune": "SARMEDE",
-      "prov": "TV",
-      "lat": 45.978221,
-      "lon": 12.385236,
-      "prezzi": {
-        "Benzina_serv": 1.898,
-        "Benzina_self": 1.898,
-        "Gasolio_serv": 2.178,
-        "Gasolio_self": 2.178
-      },
-      "dist": 15.5
-    },
-    {
-      "id": 20215,
-      "bandiera": "Energyca",
-      "nome": "ENERGYCA",
-      "indirizzo": "VIA G. MARCONI 18 31020",
-      "comune": "SERNAGLIA DELLA BATTAGLIA",
-      "prov": "TV",
-      "lat": 45.868764,
-      "lon": 12.127822,
-      "prezzi": {
-        "Benzina_serv": 1.878,
-        "Benzina_self": 1.878,
-        "Gasolio_serv": 2.178,
-        "Gasolio_self": 2.178
-      },
-      "dist": 17.54
     },
     {
       "id": 53011,
@@ -2798,8 +2798,8 @@
       "lat": 45.716039,
       "lon": 12.208991,
       "prezzi": {
-        "Benzina_serv": 1.899,
-        "Gasolio_serv": 2.159,
+        "Benzina_serv": 1.879,
+        "Gasolio_serv": 2.139,
         "Benzina speciale_serv": 2.299
       },
       "dist": 17.71
@@ -2849,8 +2849,8 @@
       "prezzi": {
         "Benzina_serv": 1.849,
         "Benzina_self": 1.849,
-        "HVO_serv": 2.089,
-        "HVO_self": 2.089
+        "HVO_serv": 2.069,
+        "HVO_self": 2.069
       },
       "dist": 16.69
     },
