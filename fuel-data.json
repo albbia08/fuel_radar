@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T14:48:43.987980+00:00",
+  "aggiornato": "2026-12-21T18:11:32.541280+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -57,6 +57,23 @@
       "dist": 4.89
     },
     {
+      "id": 5010,
+      "bandiera": "Termoveneta srl",
+      "nome": "Termoveneta srl (Cordignano)",
+      "indirizzo": "Statale 13 Pontebbana, Km. 62+500, dir. lato sx - 31016",
+      "comune": "CORDIGNANO",
+      "prov": "TV",
+      "lat": 45.943175,
+      "lon": 12.446271,
+      "prezzi": {
+        "Benzina_serv": 1.839,
+        "Benzina_self": 1.819,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.079
+      },
+      "dist": 13.57
+    },
+    {
       "id": 34265,
       "bandiera": "Tamoil",
       "nome": "2547",
@@ -70,6 +87,23 @@
         "Gasolio_self": 2.079
       },
       "dist": 17.38
+    },
+    {
+      "id": 11221,
+      "bandiera": "Pompe Bianche",
+      "nome": "Oleochimica del Piave",
+      "indirizzo": "VIA TRIESTE 259/E 31030",
+      "comune": "ARCADE",
+      "prov": "TV",
+      "lat": 45.783098,
+      "lon": 12.236712,
+      "prezzi": {
+        "Benzina_serv": 1.899,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.139,
+        "Gasolio_self": 2.089
+      },
+      "dist": 10.93
     },
     {
       "id": 12084,
@@ -141,6 +175,28 @@
       "dist": 5.52
     },
     {
+      "id": 21616,
+      "bandiera": "MZ PETROLI",
+      "nome": "MZ PETROLI  LUTRANO",
+      "indirizzo": "VIA ROMA 513 E 31043, FONTANELLE (TV) 513/E 31043",
+      "comune": "FONTANELLE",
+      "prov": "TV",
+      "lat": 45.812458,
+      "lon": 12.478357,
+      "prezzi": {
+        "Benzina_serv": 1.929,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.195,
+        "Gasolio_self": 2.095,
+        "GPL_serv": 0.849,
+        "Benzina speciale_serv": 2.389,
+        "Benzina speciale_self": 2.289,
+        "Gasolio speciale_serv": 2.489,
+        "Gasolio speciale_self": 2.389
+      },
+      "dist": 10.38
+    },
+    {
       "id": 16401,
       "bandiera": "Pompe Bianche",
       "nome": "RONCO Carburanti",
@@ -174,6 +230,23 @@
         "Gasolio_self": 2.098
       },
       "dist": 19.29
+    },
+    {
+      "id": 5023,
+      "bandiera": "Termoveneta srl",
+      "nome": "Termoveneta srl (Caneva)",
+      "indirizzo": "VIA SACILE 45 33070",
+      "comune": "CANEVA",
+      "prov": "PN",
+      "lat": 45.975047,
+      "lon": 12.485975,
+      "prezzi": {
+        "Benzina_serv": 1.839,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099
+      },
+      "dist": 18.22
     },
     {
       "id": 46140,
@@ -297,6 +370,22 @@
       "dist": 10.12
     },
     {
+      "id": 31530,
+      "bandiera": "Vega",
+      "nome": "VEGA GORGO AL MONTICANO",
+      "indirizzo": "VIA POSTUMIA DI SALA 36/37 31040",
+      "comune": "GORGO AL MONTICANO",
+      "prov": "TV",
+      "lat": 45.783496,
+      "lon": 12.571972,
+      "prezzi": {
+        "Benzina_self": 1.829,
+        "Gasolio_self": 2.099,
+        "DieselMax_self": 2.169
+      },
+      "dist": 18.3
+    },
+    {
       "id": 32454,
       "bandiera": "Tamoil",
       "nome": "STAZ. SERVIZIO REPSOL",
@@ -346,8 +435,8 @@
       "lat": 45.809271,
       "lon": 12.249689,
       "prezzi": {
-        "Benzina_serv": 1.929,
-        "Benzina_self": 1.829,
+        "Benzina_serv": 1.939,
+        "Benzina_self": 1.839,
         "Gasolio_serv": 2.199,
         "Gasolio_self": 2.099,
         "GPL_serv": 0.859,
@@ -355,6 +444,21 @@
         "DieselMax_self": 2.169
       },
       "dist": 8.58
+    },
+    {
+      "id": 62421,
+      "bandiera": "Termoveneta srl",
+      "nome": "TERMOVENETA (ODERZO)",
+      "indirizzo": "VIA POSTUMIA DA CAMINO 12/A 31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.784521,
+      "lon": 12.49672,
+      "prezzi": {
+        "Benzina_self": 1.839,
+        "Gasolio_self": 2.099
+      },
+      "dist": 12.94
     },
     {
       "id": 54207,
@@ -447,60 +551,21 @@
       "dist": 14.34
     },
     {
-      "id": 11221,
-      "bandiera": "Pompe Bianche",
-      "nome": "Oleochimica del Piave",
-      "indirizzo": "VIA TRIESTE 259/E 31030",
-      "comune": "ARCADE",
-      "prov": "TV",
-      "lat": 45.783098,
-      "lon": 12.236712,
+      "id": 63354,
+      "bandiera": "Costantin",
+      "nome": "COSTANTIN SACILE",
+      "indirizzo": "Via S. Liberale 11  33077",
+      "comune": "SACILE",
+      "prov": "PN",
+      "lat": 45.959932,
+      "lon": 12.509811,
       "prezzi": {
-        "Benzina_serv": 1.899,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.159,
-        "Gasolio_self": 2.109
+        "Benzina_serv": 1.84,
+        "Benzina_self": 1.84,
+        "Gasolio_serv": 2.11,
+        "Gasolio_self": 2.11
       },
-      "dist": 10.93
-    },
-    {
-      "id": 5010,
-      "bandiera": "Termoveneta srl",
-      "nome": "Termoveneta srl (Cordignano)",
-      "indirizzo": "Statale 13 Pontebbana, Km. 62+500, dir. lato sx - 31016",
-      "comune": "CORDIGNANO",
-      "prov": "TV",
-      "lat": 45.943175,
-      "lon": 12.446271,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.829,
-        "Gasolio_serv": 2.129,
-        "Gasolio_self": 2.109
-      },
-      "dist": 13.57
-    },
-    {
-      "id": 21616,
-      "bandiera": "MZ PETROLI",
-      "nome": "MZ PETROLI  LUTRANO",
-      "indirizzo": "VIA ROMA 513 E 31043, FONTANELLE (TV) 513/E 31043",
-      "comune": "FONTANELLE",
-      "prov": "TV",
-      "lat": 45.812458,
-      "lon": 12.478357,
-      "prezzi": {
-        "Benzina_serv": 1.929,
-        "Benzina_self": 1.829,
-        "Gasolio_serv": 2.209,
-        "Gasolio_self": 2.109,
-        "GPL_serv": 0.849,
-        "Benzina speciale_serv": 2.389,
-        "Benzina speciale_self": 2.289,
-        "Gasolio speciale_serv": 2.489,
-        "Gasolio speciale_self": 2.389
-      },
-      "dist": 10.38
+      "dist": 18.08
     },
     {
       "id": 50883,
@@ -544,6 +609,21 @@
         "HVO_self": 2.115
       },
       "dist": 12.11
+    },
+    {
+      "id": 15214,
+      "bandiera": "Pompe Bianche",
+      "nome": "SOTTANA",
+      "indirizzo": "VIA SAN ROCCO 40 31040",
+      "comune": "GIAVERA DEL MONTELLO",
+      "prov": "TV",
+      "lat": 45.785625,
+      "lon": 12.178707,
+      "prezzi": {
+        "Benzina_self": 1.855,
+        "Gasolio_self": 2.115
+      },
+      "dist": 14.68
     },
     {
       "id": 7486,
@@ -868,21 +948,6 @@
       "dist": 13.02
     },
     {
-      "id": 62421,
-      "bandiera": "Termoveneta srl",
-      "nome": "TERMOVENETA (ODERZO)",
-      "indirizzo": "VIA POSTUMIA DA CAMINO 12/A 31046",
-      "comune": "ODERZO",
-      "prov": "TV",
-      "lat": 45.784521,
-      "lon": 12.49672,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.119
-      },
-      "dist": 12.94
-    },
-    {
       "id": 30464,
       "bandiera": "Esso",
       "nome": "TORMENA NICOLA Pieve di Soligo",
@@ -916,6 +981,26 @@
         "HVO_self": 2.089
       },
       "dist": 17.42
+    },
+    {
+      "id": 63501,
+      "bandiera": "Sia fuel",
+      "nome": "SIA FUEL PORTOBUFFOLE'",
+      "indirizzo": "VIA PONTE MARON 1 31040",
+      "comune": "PORTOBUFFOLÃ",
+      "prov": "TV",
+      "lat": 45.860696,
+      "lon": 12.547277,
+      "prezzi": {
+        "Benzina_serv": 1.955,
+        "Benzina_self": 1.835,
+        "Gasolio_serv": 2.239,
+        "Gasolio_self": 2.119,
+        "GPL_serv": 0.899,
+        "HVO_serv": 2.239,
+        "HVO_self": 2.119
+      },
+      "dist": 15.38
     },
     {
       "id": 56567,
@@ -967,6 +1052,25 @@
         "Gasolio_self": 2.119
       },
       "dist": 4.08
+    },
+    {
+      "id": 36213,
+      "bandiera": "Sia fuel",
+      "nome": "Sia Fuel San Vendemiano",
+      "indirizzo": "Via Risorgimento 4 31020",
+      "comune": "SAN VENDEMIANO",
+      "prov": "TV",
+      "lat": 45.903518,
+      "lon": 12.328726,
+      "prezzi": {
+        "Benzina_serv": 1.855,
+        "Benzina_self": 1.855,
+        "Gasolio_serv": 2.119,
+        "Gasolio_self": 2.119,
+        "S-Diesel_serv": 2.219,
+        "S-Diesel_self": 2.219
+      },
+      "dist": 7.17
     },
     {
       "id": 9880,
@@ -1030,21 +1134,21 @@
       "dist": 17.44
     },
     {
-      "id": 63354,
+      "id": 12813,
       "bandiera": "Costantin",
-      "nome": "COSTANTIN SACILE",
-      "indirizzo": "Via S. Liberale 11  33077",
-      "comune": "SACILE",
-      "prov": "PN",
-      "lat": 45.959932,
-      "lon": 12.509811,
+      "nome": "COSTANTIN",
+      "indirizzo": "VIALE DELLA REPUBBLICA 278 31100",
+      "comune": "TREVISO",
+      "prov": "TV",
+      "lat": 45.689769,
+      "lon": 12.248934,
       "prezzi": {
         "Benzina_serv": 1.84,
         "Benzina_self": 1.84,
         "Gasolio_serv": 2.12,
         "Gasolio_self": 2.12
       },
-      "dist": 18.08
+      "dist": 18.57
     },
     {
       "id": 43950,
@@ -1068,43 +1172,21 @@
       "dist": 3.24
     },
     {
-      "id": 63501,
-      "bandiera": "Sia fuel",
-      "nome": "SIA FUEL PORTOBUFFOLE'",
-      "indirizzo": "VIA PONTE MARON 1 31040",
-      "comune": "PORTOBUFFOLÃ",
-      "prov": "TV",
-      "lat": 45.860696,
-      "lon": 12.547277,
+      "id": 61741,
+      "bandiera": "San Marco Petroli",
+      "nome": "SMP BRUGNERA",
+      "indirizzo": "Via Casut 28a  33070",
+      "comune": "BRUGNERA",
+      "prov": "PN",
+      "lat": 45.926403,
+      "lon": 12.552404,
       "prezzi": {
-        "Benzina_serv": 1.955,
-        "Benzina_self": 1.835,
-        "Gasolio_serv": 2.245,
+        "Benzina_self": 1.845,
         "Gasolio_self": 2.125,
-        "GPL_serv": 0.859,
-        "HVO_serv": 2.245,
-        "HVO_self": 2.125
+        "GPL_serv": 0.849,
+        "F101_self": 2.045
       },
-      "dist": 15.38
-    },
-    {
-      "id": 36213,
-      "bandiera": "Sia fuel",
-      "nome": "Sia Fuel San Vendemiano",
-      "indirizzo": "Via Risorgimento 4 31020",
-      "comune": "SAN VENDEMIANO",
-      "prov": "TV",
-      "lat": 45.903518,
-      "lon": 12.328726,
-      "prezzi": {
-        "Benzina_serv": 1.855,
-        "Benzina_self": 1.855,
-        "Gasolio_serv": 2.125,
-        "Gasolio_self": 2.125,
-        "S-Diesel_serv": 2.225,
-        "S-Diesel_self": 2.225
-      },
-      "dist": 7.17
+      "dist": 18.28
     },
     {
       "id": 64170,
@@ -1135,8 +1217,8 @@
       "lat": 45.914906,
       "lon": 12.252873,
       "prezzi": {
-        "Benzina_serv": 1.878,
-        "Benzina_self": 1.878,
+        "Benzina_serv": 1.858,
+        "Benzina_self": 1.858,
         "Gasolio_serv": 2.128,
         "Gasolio_self": 2.128
       },
@@ -1160,23 +1242,6 @@
         "Gasolio speciale_self": 2.258
       },
       "dist": 9.58
-    },
-    {
-      "id": 5023,
-      "bandiera": "Termoveneta srl",
-      "nome": "Termoveneta srl (Caneva)",
-      "indirizzo": "VIA SACILE 45 33070",
-      "comune": "CANEVA",
-      "prov": "PN",
-      "lat": 45.975047,
-      "lon": 12.485975,
-      "prezzi": {
-        "Benzina_serv": 1.859,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.129,
-        "Gasolio_self": 2.129
-      },
-      "dist": 18.22
     },
     {
       "id": 50985,
@@ -1280,22 +1345,6 @@
       "dist": 19.7
     },
     {
-      "id": 31530,
-      "bandiera": "Vega",
-      "nome": "VEGA GORGO AL MONTICANO",
-      "indirizzo": "VIA POSTUMIA DI SALA 36/37 31040",
-      "comune": "GORGO AL MONTICANO",
-      "prov": "TV",
-      "lat": 45.783496,
-      "lon": 12.571972,
-      "prezzi": {
-        "Benzina_self": 1.849,
-        "Gasolio_self": 2.129,
-        "DieselMax_self": 2.199
-      },
-      "dist": 18.3
-    },
-    {
       "id": 52517,
       "bandiera": "Pompe Bianche",
       "nome": "GPOL MARENO",
@@ -1377,7 +1426,7 @@
       "lat": 45.78231,
       "lon": 12.411576,
       "prezzi": {
-        "Benzina_self": 1.829,
+        "Benzina_self": 1.839,
         "Gasolio_self": 2.129,
         "GPL_serv": 0.859,
         "DieselMax_serv": 2.199,
@@ -1476,6 +1525,44 @@
         "Gasolio speciale_self": 2.229
       },
       "dist": 3.88
+    },
+    {
+      "id": 34170,
+      "bandiera": "Sia fuel",
+      "nome": "Sia Fuel Villorba",
+      "indirizzo": "Via Postioma 45/A 31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.735427,
+      "lon": 12.259365,
+      "prezzi": {
+        "Benzina_serv": 1.969,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.249,
+        "Gasolio_self": 2.129,
+        "S-Diesel_serv": 2.349,
+        "S-Diesel_self": 2.229
+      },
+      "dist": 13.7
+    },
+    {
+      "id": 43207,
+      "bandiera": "Sia fuel",
+      "nome": "Sia Fuel Villorba 2 Castrette",
+      "indirizzo": "Via Roma 177 31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.735151,
+      "lon": 12.250231,
+      "prezzi": {
+        "Benzina_serv": 1.969,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.249,
+        "Gasolio_self": 2.129,
+        "S-Diesel_serv": 2.349,
+        "S-Diesel_self": 2.229
+      },
+      "dist": 14.11
     },
     {
       "id": 62637,
@@ -1586,6 +1673,26 @@
       "dist": 11.64
     },
     {
+      "id": 35741,
+      "bandiera": "Agip Eni",
+      "nome": "STAZ. ENI MARCON ALDO DI MORENO E RENZO MARCON SNC",
+      "indirizzo": "VIA POSTUMIA OVEST 65 31048",
+      "comune": "SAN BIAGIO DI CALLALTA",
+      "prov": "TV",
+      "lat": 45.680746,
+      "lon": 12.349931,
+      "prezzi": {
+        "Benzina_serv": 2.07,
+        "Benzina_self": 1.87,
+        "Gasolio_serv": 2.33,
+        "Gasolio_self": 2.13,
+        "GPL_serv": 0.859,
+        "Blue Diesel_serv": 2.43,
+        "Blue Diesel_self": 2.23
+      },
+      "dist": 17.81
+    },
+    {
       "id": 57352,
       "bandiera": "Agip Eni",
       "nome": "3618 TREVISO FELISSENT",
@@ -1626,38 +1733,6 @@
       "dist": 14.26
     },
     {
-      "id": 61741,
-      "bandiera": "San Marco Petroli",
-      "nome": "SMP BRUGNERA",
-      "indirizzo": "Via Casut 28a  33070",
-      "comune": "BRUGNERA",
-      "prov": "PN",
-      "lat": 45.926403,
-      "lon": 12.552404,
-      "prezzi": {
-        "Benzina_self": 1.845,
-        "Gasolio_self": 2.135,
-        "GPL_serv": 0.849,
-        "F101_self": 2.045
-      },
-      "dist": 18.28
-    },
-    {
-      "id": 15214,
-      "bandiera": "Pompe Bianche",
-      "nome": "SOTTANA",
-      "indirizzo": "VIA SAN ROCCO 40 31040",
-      "comune": "GIAVERA DEL MONTELLO",
-      "prov": "TV",
-      "lat": 45.785625,
-      "lon": 12.178707,
-      "prezzi": {
-        "Benzina_self": 1.865,
-        "Gasolio_self": 2.135
-      },
-      "dist": 14.68
-    },
-    {
       "id": 4604,
       "bandiera": "Agip Eni",
       "nome": "ENI",
@@ -1693,44 +1768,6 @@
         "Blue Diesel_self": 2.235
       },
       "dist": 13.82
-    },
-    {
-      "id": 34170,
-      "bandiera": "Sia fuel",
-      "nome": "Sia Fuel Villorba",
-      "indirizzo": "Via Postioma 45/A 31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.735427,
-      "lon": 12.259365,
-      "prezzi": {
-        "Benzina_serv": 1.975,
-        "Benzina_self": 1.855,
-        "Gasolio_serv": 2.255,
-        "Gasolio_self": 2.135,
-        "S-Diesel_serv": 2.355,
-        "S-Diesel_self": 2.235
-      },
-      "dist": 13.7
-    },
-    {
-      "id": 43207,
-      "bandiera": "Sia fuel",
-      "nome": "Sia Fuel Villorba 2 Castrette",
-      "indirizzo": "Via Roma 177 31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.735151,
-      "lon": 12.250231,
-      "prezzi": {
-        "Benzina_serv": 1.975,
-        "Benzina_self": 1.855,
-        "Gasolio_serv": 2.255,
-        "Gasolio_self": 2.135,
-        "S-Diesel_serv": 2.355,
-        "S-Diesel_self": 2.235
-      },
-      "dist": 14.11
     },
     {
       "id": 13190,
@@ -2069,43 +2106,6 @@
         "Blue Diesel_self": 2.3
       },
       "dist": 15.81
-    },
-    {
-      "id": 35741,
-      "bandiera": "Agip Eni",
-      "nome": "STAZ. ENI MARCON ALDO DI MORENO E RENZO MARCON SNC",
-      "indirizzo": "VIA POSTUMIA OVEST 65 31048",
-      "comune": "SAN BIAGIO DI CALLALTA",
-      "prov": "TV",
-      "lat": 45.680746,
-      "lon": 12.349931,
-      "prezzi": {
-        "Benzina_serv": 2.08,
-        "Benzina_self": 1.88,
-        "Gasolio_serv": 2.34,
-        "Gasolio_self": 2.14,
-        "GPL_serv": 0.859,
-        "Blue Diesel_serv": 2.44,
-        "Blue Diesel_self": 2.24
-      },
-      "dist": 17.81
-    },
-    {
-      "id": 12813,
-      "bandiera": "Costantin",
-      "nome": "COSTANTIN",
-      "indirizzo": "VIALE DELLA REPUBBLICA 278 31100",
-      "comune": "TREVISO",
-      "prov": "TV",
-      "lat": 45.689769,
-      "lon": 12.248934,
-      "prezzi": {
-        "Benzina_serv": 1.86,
-        "Benzina_self": 1.86,
-        "Gasolio_serv": 2.14,
-        "Gasolio_self": 2.14
-      },
-      "dist": 18.57
     },
     {
       "id": 21064,
