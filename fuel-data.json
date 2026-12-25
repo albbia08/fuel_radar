@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-24T15:55:12.788007+00:00",
+  "aggiornato": "2026-12-25T15:58:08.268810+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -43,23 +43,6 @@
         "GPL_serv": 0.857
       },
       "dist": 11.11
-    },
-    {
-      "id": 32470,
-      "bandiera": "Oil Italia",
-      "nome": "OIL ITALIA SAN BIAGIO DI CALLALTA",
-      "indirizzo": "VIA POSTUMIA EST, 159 31048",
-      "comune": "SAN BIAGIO DI CALLALTA",
-      "prov": "TV",
-      "lat": 45.706189,
-      "lon": 12.443084,
-      "prezzi": {
-        "Benzina_serv": 1.825,
-        "Benzina_self": 1.825,
-        "Gasolio_serv": 2.075,
-        "Gasolio_self": 2.075
-      },
-      "dist": 16.6
     },
     {
       "id": 36186,
@@ -143,6 +126,23 @@
       "dist": 17.38
     },
     {
+      "id": 32470,
+      "bandiera": "Oil Italia",
+      "nome": "OIL ITALIA SAN BIAGIO DI CALLALTA",
+      "indirizzo": "VIA POSTUMIA EST, 159 31048",
+      "comune": "SAN BIAGIO DI CALLALTA",
+      "prov": "TV",
+      "lat": 45.706189,
+      "lon": 12.443084,
+      "prezzi": {
+        "Benzina_serv": 1.829,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.079,
+        "Gasolio_self": 2.079
+      },
+      "dist": 16.6
+    },
+    {
       "id": 21616,
       "bandiera": "MZ PETROLI",
       "nome": "MZ PETROLI  LUTRANO",
@@ -181,6 +181,23 @@
         "Metano_serv": 2.298
       },
       "dist": 14.34
+    },
+    {
+      "id": 12269,
+      "bandiera": "Pompe Bianche",
+      "nome": "PINESE",
+      "indirizzo": "XVIII GIUGNO 1918 2 31058",
+      "comune": "SUSEGANA",
+      "prov": "TV",
+      "lat": 45.832059,
+      "lon": 12.226496,
+      "prezzi": {
+        "Benzina_serv": 1.839,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.088,
+        "Gasolio_self": 2.088
+      },
+      "dist": 9.67
     },
     {
       "id": 11221,
@@ -305,24 +322,6 @@
       "dist": 5.52
     },
     {
-      "id": 50178,
-      "bandiera": "Oil Italia",
-      "nome": "OIL ITALIA FONTANELLE",
-      "indirizzo": "Via Vallonto 52 31043",
-      "comune": "FONTANELLE",
-      "prov": "TV",
-      "lat": 45.856603,
-      "lon": 12.474332,
-      "prezzi": {
-        "Benzina_serv": 1.827,
-        "Benzina_self": 1.827,
-        "Gasolio_serv": 2.095,
-        "Gasolio_self": 2.095,
-        "GPL_serv": 0.849
-      },
-      "dist": 9.73
-    },
-    {
       "id": 7486,
       "bandiera": "AZZALINI ENERGIE",
       "nome": "AZZALINI ENERGIE ORMELLE",
@@ -336,6 +335,23 @@
         "Gasolio_self": 2.095
       },
       "dist": 9.33
+    },
+    {
+      "id": 62630,
+      "bandiera": "AZZALINI ENERGIE",
+      "nome": "Azzalini Energie Colle Umberto",
+      "indirizzo": "Via MenarÃ¨",
+      "comune": "COLLE UMBERTO",
+      "prov": "TV",
+      "lat": 45.943523,
+      "lon": 12.323323,
+      "prezzi": {
+        "Benzina_serv": 1.877,
+        "Benzina_self": 1.847,
+        "Gasolio_serv": 2.127,
+        "Gasolio_self": 2.097
+      },
+      "dist": 11.61
     },
     {
       "id": 56599,
@@ -358,6 +374,25 @@
         "Gasolio speciale_self": 2.198
       },
       "dist": 15.94
+    },
+    {
+      "id": 64170,
+      "bandiera": "Energyca",
+      "nome": "Energyca",
+      "indirizzo": "Via Camaldolesi 10  31046",
+      "comune": "ODERZO",
+      "prov": "TV",
+      "lat": 45.790879,
+      "lon": 12.488067,
+      "prezzi": {
+        "Benzina_serv": 1.858,
+        "Benzina_self": 1.858,
+        "Gasolio_serv": 2.098,
+        "Gasolio_self": 2.098,
+        "Gasolio speciale_serv": 2.198,
+        "Gasolio speciale_self": 2.198
+      },
+      "dist": 12.01
     },
     {
       "id": 5023,
@@ -408,6 +443,25 @@
         "Gasolio_self": 2.099
       },
       "dist": 17.29
+    },
+    {
+      "id": 12698,
+      "bandiera": "Pompe Bianche",
+      "nome": "CARBURANTI PIAVE di Cella Christian",
+      "indirizzo": "VIA STABIUZZO 14 31010",
+      "comune": "CIMADOLMO",
+      "prov": "TV",
+      "lat": 45.774518,
+      "lon": 12.370646,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099,
+        "Gasolio speciale_serv": 2.219,
+        "Gasolio speciale_self": 2.219
+      },
+      "dist": 7.54
     },
     {
       "id": 58636,
@@ -496,6 +550,23 @@
       "dist": 6.54
     },
     {
+      "id": 13967,
+      "bandiera": "Pompe Bianche",
+      "nome": "STOP&GO",
+      "indirizzo": "VIA ORTIGARA 106 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.869737,
+      "lon": 12.265924,
+      "prezzi": {
+        "Benzina_serv": 1.849,
+        "Benzina_self": 1.849,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099
+      },
+      "dist": 7.31
+    },
+    {
       "id": 6491,
       "bandiera": "Q8",
       "nome": "CORDIGNANO VIA TRIESTE IMP.Q8",
@@ -511,6 +582,24 @@
       "dist": 12.74
     },
     {
+      "id": 50178,
+      "bandiera": "Oil Italia",
+      "nome": "OIL ITALIA FONTANELLE",
+      "indirizzo": "Via Vallonto 52 31043",
+      "comune": "FONTANELLE",
+      "prov": "TV",
+      "lat": 45.856603,
+      "lon": 12.474332,
+      "prezzi": {
+        "Benzina_serv": 1.829,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099,
+        "GPL_serv": 0.849
+      },
+      "dist": 9.73
+    },
+    {
       "id": 62492,
       "bandiera": "Tamoil",
       "nome": "Tocchet Moreno",
@@ -520,8 +609,8 @@
       "lat": 45.930121,
       "lon": 12.376191,
       "prezzi": {
-        "Benzina_serv": 1.989,
-        "Benzina_self": 1.829,
+        "Benzina_serv": 1.999,
+        "Benzina_self": 1.839,
         "Gasolio_serv": 2.259,
         "Gasolio_self": 2.099
       },
@@ -555,7 +644,7 @@
       "prezzi": {
         "Benzina_self": 1.849,
         "Gasolio_self": 2.099,
-        "GPL_serv": 0.859
+        "GPL_serv": 0.849
       },
       "dist": 13.93
     },
@@ -684,6 +773,38 @@
       "dist": 13.78
     },
     {
+      "id": 42368,
+      "bandiera": "Noaloil",
+      "nome": "NOALOIL PV13 Negrisia",
+      "indirizzo": "Via San Romano 64 31047",
+      "comune": "PONTE DI PIAVE",
+      "prov": "TV",
+      "lat": 45.733576,
+      "lon": 12.432668,
+      "prezzi": {
+        "Benzina_self": 1.819,
+        "Gasolio_self": 2.099,
+        "Gasolio speciale_self": 2.169
+      },
+      "dist": 13.52
+    },
+    {
+      "id": 54315,
+      "bandiera": "Noaloil",
+      "nome": "PV 17 PortobuffolÃ¨",
+      "indirizzo": "Via Provinciale 18 31040",
+      "comune": "PORTOBUFFOLÃ",
+      "prov": "TV",
+      "lat": 45.853619,
+      "lon": 12.535985,
+      "prezzi": {
+        "Benzina_self": 1.819,
+        "Gasolio_self": 2.099,
+        "Gasolio speciale_self": 2.169
+      },
+      "dist": 14.42
+    },
+    {
       "id": 60426,
       "bandiera": "Tamoil",
       "nome": "CARS & FUES SRLS",
@@ -693,14 +814,30 @@
       "lat": 45.857314,
       "lon": 12.305627,
       "prezzi": {
-        "Benzina_serv": 1.959,
-        "Benzina_self": 1.839,
+        "Benzina_serv": 1.969,
+        "Benzina_self": 1.849,
         "Gasolio_serv": 2.179,
         "Gasolio_self": 2.099,
         "HVO_serv": 2.149,
         "HVO_self": 2.069
       },
       "dist": 3.94
+    },
+    {
+      "id": 8853,
+      "bandiera": "bioil",
+      "nome": "Bioil",
+      "indirizzo": "PIANA DELLA SERNAGLIA 9 31020",
+      "comune": "SERNAGLIA DELLA BATTAGLIA",
+      "prov": "TV",
+      "lat": 45.870224,
+      "lon": 12.159339,
+      "prezzi": {
+        "Benzina_self": 1.839,
+        "Gasolio_self": 2.099,
+        "GPL_serv": 0.859
+      },
+      "dist": 15.17
     },
     {
       "id": 9880,
@@ -777,42 +914,6 @@
         "Gasolio_self": 2.099
       },
       "dist": 19.36
-    },
-    {
-      "id": 62630,
-      "bandiera": "AZZALINI ENERGIE",
-      "nome": "Azzalini Energie Colle Umberto",
-      "indirizzo": "Via MenarÃ¨",
-      "comune": "COLLE UMBERTO",
-      "prov": "TV",
-      "lat": 45.943523,
-      "lon": 12.323323,
-      "prezzi": {
-        "Benzina_serv": 1.869,
-        "Benzina_self": 1.839,
-        "Gasolio_serv": 2.135,
-        "Gasolio_self": 2.105
-      },
-      "dist": 11.61
-    },
-    {
-      "id": 64170,
-      "bandiera": "Energyca",
-      "nome": "Energyca",
-      "indirizzo": "Via Camaldolesi 10  31046",
-      "comune": "ODERZO",
-      "prov": "TV",
-      "lat": 45.790879,
-      "lon": 12.488067,
-      "prezzi": {
-        "Benzina_serv": 1.858,
-        "Benzina_self": 1.858,
-        "Gasolio_serv": 2.108,
-        "Gasolio_self": 2.108,
-        "Gasolio speciale_serv": 2.198,
-        "Gasolio speciale_self": 2.198
-      },
-      "dist": 12.01
     },
     {
       "id": 64111,
@@ -1058,23 +1159,6 @@
       "dist": 13.0
     },
     {
-      "id": 12269,
-      "bandiera": "Pompe Bianche",
-      "nome": "PINESE",
-      "indirizzo": "XVIII GIUGNO 1918 2 31058",
-      "comune": "SUSEGANA",
-      "prov": "TV",
-      "lat": 45.832059,
-      "lon": 12.226496,
-      "prezzi": {
-        "Benzina_serv": 1.839,
-        "Benzina_self": 1.839,
-        "Gasolio_serv": 2.118,
-        "Gasolio_self": 2.118
-      },
-      "dist": 9.67
-    },
-    {
       "id": 22355,
       "bandiera": "Q8",
       "nome": "BRUGNERA VIA I.SANTAROSSA 2-LOC.MARON",
@@ -1105,25 +1189,6 @@
         "Gasolio_self": 2.119
       },
       "dist": 15.72
-    },
-    {
-      "id": 12698,
-      "bandiera": "Pompe Bianche",
-      "nome": "CARBURANTI PIAVE di Cella Christian",
-      "indirizzo": "VIA STABIUZZO 14 31010",
-      "comune": "CIMADOLMO",
-      "prov": "TV",
-      "lat": 45.774518,
-      "lon": 12.370646,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.119,
-        "Gasolio_self": 2.119,
-        "Gasolio speciale_serv": 2.239,
-        "Gasolio speciale_self": 2.239
-      },
-      "dist": 7.54
     },
     {
       "id": 11897,
@@ -1190,23 +1255,6 @@
       "dist": 6.54
     },
     {
-      "id": 13967,
-      "bandiera": "Pompe Bianche",
-      "nome": "STOP&GO",
-      "indirizzo": "VIA ORTIGARA 106 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.869737,
-      "lon": 12.265924,
-      "prezzi": {
-        "Benzina_serv": 1.849,
-        "Benzina_self": 1.849,
-        "Gasolio_serv": 2.119,
-        "Gasolio_self": 2.119
-      },
-      "dist": 7.31
-    },
-    {
       "id": 60864,
       "bandiera": "Retitalia",
       "nome": "RETITALIA 80104 - GAIARINE",
@@ -1265,6 +1313,23 @@
       "dist": 1.22
     },
     {
+      "id": 61728,
+      "bandiera": "San Marco Petroli",
+      "nome": "SMP MASERADA SUL PIAVE",
+      "indirizzo": "Via Papadopoli Sud 2  31052",
+      "comune": "MASERADA SUL PIAVE",
+      "prov": "TV",
+      "lat": 45.742589,
+      "lon": 12.325691,
+      "prezzi": {
+        "Benzina_self": 1.859,
+        "Gasolio_self": 2.119,
+        "F101_self": 2.059,
+        "REHVO_self": 2.104
+      },
+      "dist": 11.1
+    },
+    {
       "id": 30464,
       "bandiera": "Esso",
       "nome": "TORMENA NICOLA Pieve di Soligo",
@@ -1313,10 +1378,10 @@
         "Benzina_self": 1.839,
         "Gasolio_serv": 2.309,
         "Gasolio_self": 2.119,
-        "Benzina Shell V Power_serv": 1.989,
-        "Benzina Shell V Power_self": 1.939,
-        "Diesel Shell V Power_serv": 2.269,
-        "Diesel Shell V Power_self": 2.219
+        "Benzina Shell V Power_serv": 2.139,
+        "Benzina Shell V Power_self": 2.089,
+        "Diesel Shell V Power_serv": 2.419,
+        "Diesel Shell V Power_self": 2.369
       },
       "dist": 17.17
     },
@@ -1431,6 +1496,23 @@
       "dist": 14.49
     },
     {
+      "id": 28539,
+      "bandiera": "Costantin",
+      "nome": "COSTANTIN - CARBONERA",
+      "indirizzo": "via postioma   31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.740032,
+      "lon": 12.292905,
+      "prezzi": {
+        "Benzina_self": 1.84,
+        "Gasolio_self": 2.12,
+        "Benzina speciale_self": 2.04,
+        "HVO100_self": 2.12
+      },
+      "dist": 12.08
+    },
+    {
       "id": 12813,
       "bandiera": "Costantin",
       "nome": "COSTANTIN",
@@ -1446,27 +1528,6 @@
         "Gasolio_self": 2.12
       },
       "dist": 18.57
-    },
-    {
-      "id": 43950,
-      "bandiera": "Costantin",
-      "nome": "COSTANTIN VAZZOLA",
-      "indirizzo": "Via Piave  14 31028",
-      "comune": "VAZZOLA",
-      "prov": "TV",
-      "lat": 45.811813,
-      "lon": 12.348444,
-      "prezzi": {
-        "Benzina_serv": 1.84,
-        "Benzina_self": 1.84,
-        "Gasolio_serv": 2.12,
-        "Gasolio_self": 2.12,
-        "Benzina speciale_serv": 2.04,
-        "Benzina speciale_self": 2.04,
-        "HVO100_serv": 2.12,
-        "HVO100_self": 2.12
-      },
-      "dist": 3.24
     },
     {
       "id": 16587,
@@ -1579,6 +1640,20 @@
       "dist": 12.98
     },
     {
+      "id": 62772,
+      "bandiera": "Sarni Oil",
+      "nome": "CERVADA EST",
+      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.942436,
+      "lon": 12.304508,
+      "prezzi": {
+        "Gasolio_self": 2.129
+      },
+      "dist": 11.84
+    },
+    {
       "id": 4115,
       "bandiera": "Trivengas",
       "nome": "Trivengas",
@@ -1594,55 +1669,6 @@
         "Gasolio_self": 2.129
       },
       "dist": 19.7
-    },
-    {
-      "id": 61728,
-      "bandiera": "San Marco Petroli",
-      "nome": "SMP MASERADA SUL PIAVE",
-      "indirizzo": "Via Papadopoli Sud 2  31052",
-      "comune": "MASERADA SUL PIAVE",
-      "prov": "TV",
-      "lat": 45.742589,
-      "lon": 12.325691,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.129,
-        "F101_self": 2.059,
-        "REHVO_self": 2.114
-      },
-      "dist": 11.1
-    },
-    {
-      "id": 42368,
-      "bandiera": "Noaloil",
-      "nome": "NOALOIL PV13 Negrisia",
-      "indirizzo": "Via San Romano 64 31047",
-      "comune": "PONTE DI PIAVE",
-      "prov": "TV",
-      "lat": 45.733576,
-      "lon": 12.432668,
-      "prezzi": {
-        "Benzina_self": 1.839,
-        "Gasolio_self": 2.129,
-        "Gasolio speciale_self": 2.199
-      },
-      "dist": 13.52
-    },
-    {
-      "id": 54315,
-      "bandiera": "Noaloil",
-      "nome": "PV 17 PortobuffolÃ¨",
-      "indirizzo": "Via Provinciale 18 31040",
-      "comune": "PORTOBUFFOLÃ",
-      "prov": "TV",
-      "lat": 45.853619,
-      "lon": 12.535985,
-      "prezzi": {
-        "Benzina_self": 1.839,
-        "Gasolio_self": 2.129,
-        "Gasolio speciale_self": 2.199
-      },
-      "dist": 14.42
     },
     {
       "id": 58721,
@@ -1664,22 +1690,6 @@
         "HVO_self": 2.099
       },
       "dist": 5.12
-    },
-    {
-      "id": 8853,
-      "bandiera": "bioil",
-      "nome": "Bioil",
-      "indirizzo": "PIANA DELLA SERNAGLIA 9 31020",
-      "comune": "SERNAGLIA DELLA BATTAGLIA",
-      "prov": "TV",
-      "lat": 45.870224,
-      "lon": 12.159339,
-      "prezzi": {
-        "Benzina_self": 1.849,
-        "Gasolio_self": 2.129,
-        "GPL_serv": 0.859
-      },
-      "dist": 15.17
     },
     {
       "id": 6320,
@@ -1821,23 +1831,6 @@
       "dist": 19.15
     },
     {
-      "id": 28539,
-      "bandiera": "Costantin",
-      "nome": "COSTANTIN - CARBONERA",
-      "indirizzo": "via postioma   31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.740032,
-      "lon": 12.292905,
-      "prezzi": {
-        "Benzina_self": 1.85,
-        "Gasolio_self": 2.13,
-        "Benzina speciale_self": 2.05,
-        "HVO100_self": 2.13
-      },
-      "dist": 12.08
-    },
-    {
       "id": 60981,
       "bandiera": "Agip Eni",
       "nome": "ENI 13642 CONEGLIANO",
@@ -1941,6 +1934,25 @@
         "HVOlution_self": 2.13
       },
       "dist": 17.1
+    },
+    {
+      "id": 54880,
+      "bandiera": "Agip Eni",
+      "nome": "FUEL FM",
+      "indirizzo": "ROMA 251 31020",
+      "comune": "VILLORBA",
+      "prov": "TV",
+      "lat": 45.735304,
+      "lon": 12.236667,
+      "prezzi": {
+        "Benzina_serv": 2.08,
+        "Benzina_self": 1.87,
+        "Gasolio_serv": 2.34,
+        "Gasolio_self": 2.13,
+        "Blue Diesel_serv": 2.44,
+        "Blue Diesel_self": 2.23
+      },
+      "dist": 14.7
     },
     {
       "id": 61270,
@@ -2382,25 +2394,6 @@
       "dist": 16.99
     },
     {
-      "id": 54880,
-      "bandiera": "Agip Eni",
-      "nome": "FUEL FM",
-      "indirizzo": "ROMA 251 31020",
-      "comune": "VILLORBA",
-      "prov": "TV",
-      "lat": 45.735304,
-      "lon": 12.236667,
-      "prezzi": {
-        "Benzina_serv": 2.09,
-        "Benzina_self": 1.88,
-        "Gasolio_serv": 2.36,
-        "Gasolio_self": 2.15,
-        "Blue Diesel_serv": 2.46,
-        "Blue Diesel_self": 2.25
-      },
-      "dist": 14.7
-    },
-    {
       "id": 62493,
       "bandiera": "Api-Ip",
       "nome": "IP  41210",
@@ -2450,25 +2443,9 @@
         "Gasolio_self": 2.16,
         "GPL_serv": 0.859,
         "Benzina speciale_serv": 2.18,
-        "Benzina speciale_self": 2.08,
-        "HVO100_serv": 2.19,
-        "HVO100_self": 2.09
+        "Benzina speciale_self": 2.08
       },
       "dist": 7.32
-    },
-    {
-      "id": 62772,
-      "bandiera": "Sarni Oil",
-      "nome": "CERVADA EST",
-      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.942436,
-      "lon": 12.304508,
-      "prezzi": {
-        "Gasolio_self": 2.168
-      },
-      "dist": 11.84
     },
     {
       "id": 38263,
@@ -2535,6 +2512,26 @@
       "dist": 17.55
     },
     {
+      "id": 36253,
+      "bandiera": "Sarni Oil",
+      "nome": "CERVADA EST",
+      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.942436,
+      "lon": 12.304508,
+      "prezzi": {
+        "Benzina_serv": 2.099,
+        "Benzina_self": 1.899,
+        "Gasolio_serv": 2.399,
+        "Gasolio_self": 2.179,
+        "GPL_serv": 0.899,
+        "Gasolio speciale_serv": 2.599,
+        "Gasolio speciale_self": 2.399
+      },
+      "dist": 11.84
+    },
+    {
       "id": 53011,
       "bandiera": "Api-Ip",
       "nome": "PV. NERVESA DELLA BATTAGLIA - ITALIANA PETROLI",
@@ -2548,26 +2545,6 @@
         "Gasolio_self": 2.179
       },
       "dist": 10.52
-    },
-    {
-      "id": 36253,
-      "bandiera": "Sarni Oil",
-      "nome": "CERVADA EST",
-      "indirizzo": "Autostrada A27 MESTRE-BELLUNO, Km. 49+700, dir. nord - 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.942436,
-      "lon": 12.304508,
-      "prezzi": {
-        "Benzina_serv": 2.099,
-        "Benzina_self": 1.899,
-        "Gasolio_serv": 2.399,
-        "Gasolio_self": 2.199,
-        "GPL_serv": 0.899,
-        "Gasolio speciale_serv": 2.599,
-        "Gasolio speciale_self": 2.399
-      },
-      "dist": 11.84
     },
     {
       "id": 13485,
@@ -2945,7 +2922,7 @@
     }
   ],
   "meta": {
-    "totale": 168,
+    "totale": 167,
     "fonte": "MIMIT Osservaprezzi",
     "licenza": "IODL 2.0"
   }
