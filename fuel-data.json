@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-25T15:58:08.268810+00:00",
+  "aggiornato": "2026-12-26T15:15:35.015309+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -7,25 +7,6 @@
     "raggio_km": 20.0
   },
   "impianti": [
-    {
-      "id": 36213,
-      "bandiera": "Sia fuel",
-      "nome": "Sia Fuel San Vendemiano",
-      "indirizzo": "Via Risorgimento 4 31020",
-      "comune": "SAN VENDEMIANO",
-      "prov": "TV",
-      "lat": 45.903518,
-      "lon": 12.328726,
-      "prezzi": {
-        "Benzina_serv": 1.855,
-        "Benzina_self": 1.855,
-        "Gasolio_serv": 2.109,
-        "Gasolio_self": 2.009,
-        "S-Diesel_serv": 2.219,
-        "S-Diesel_self": 2.219
-      },
-      "dist": 7.17
-    },
     {
       "id": 16401,
       "bandiera": "Pompe Bianche",
@@ -77,23 +58,6 @@
       "dist": 19.29
     },
     {
-      "id": 48343,
-      "bandiera": "Enercoop",
-      "nome": "Enercoop Conegliano",
-      "indirizzo": "VIA SAN GIUSEPPE SNC 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.876318,
-      "lon": 12.313257,
-      "prezzi": {
-        "Benzina_self": 1.819,
-        "Gasolio_self": 2.079,
-        "Metano_serv": 2.299,
-        "GPL_serv": 0.849
-      },
-      "dist": 4.89
-    },
-    {
       "id": 5010,
       "bandiera": "Termoveneta srl",
       "nome": "Termoveneta srl (Cordignano)",
@@ -141,6 +105,26 @@
         "Gasolio_self": 2.079
       },
       "dist": 16.6
+    },
+    {
+      "id": 40299,
+      "bandiera": "CARBURANTI PIAVE",
+      "nome": "CARBURANTI PIAVE   CIMETTA",
+      "indirizzo": "VIA CADORE MARE 10 31013,  CODOGNE' (TV) 10 31013",
+      "comune": "CODOGNÃ",
+      "prov": "TV",
+      "lat": 45.856159,
+      "lon": 12.418533,
+      "prezzi": {
+        "Benzina_serv": 1.925,
+        "Benzina_self": 1.825,
+        "Gasolio_serv": 2.185,
+        "Gasolio_self": 2.085,
+        "GPL_serv": 0.859,
+        "Gasolio speciale_serv": 2.489,
+        "Gasolio speciale_self": 2.389
+      },
+      "dist": 5.52
     },
     {
       "id": 21616,
@@ -217,6 +201,36 @@
       "dist": 10.93
     },
     {
+      "id": 6487,
+      "bandiera": "Q8",
+      "nome": "CONEGLIANO VIA LOURDES 44",
+      "indirizzo": "VIA LOURDES 44 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.895051,
+      "lon": 12.296328,
+      "prezzi": {
+        "Benzina_self": 1.849,
+        "Gasolio_self": 2.089
+      },
+      "dist": 7.35
+    },
+    {
+      "id": 23082,
+      "bandiera": "Q8",
+      "nome": "CONEGLIANO VIA XXIV MAGGIO ,192",
+      "indirizzo": "VIA XXIV MAGGIO 192 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.895411,
+      "lon": 12.321404,
+      "prezzi": {
+        "Benzina_self": 1.849,
+        "Gasolio_self": 2.089
+      },
+      "dist": 6.47
+    },
+    {
       "id": 12084,
       "bandiera": "Api-Ip",
       "nome": "PONTE DI PIAVE",
@@ -241,7 +255,7 @@
       "lat": 45.853908,
       "lon": 12.307193,
       "prezzi": {
-        "Benzina_self": 1.829,
+        "Benzina_self": 1.839,
         "Gasolio_self": 2.089
       },
       "dist": 3.67
@@ -281,6 +295,23 @@
       "dist": 10.45
     },
     {
+      "id": 62630,
+      "bandiera": "AZZALINI ENERGIE",
+      "nome": "Azzalini Energie Colle Umberto",
+      "indirizzo": "Via MenarÃ¨",
+      "comune": "COLLE UMBERTO",
+      "prov": "TV",
+      "lat": 45.943523,
+      "lon": 12.323323,
+      "prezzi": {
+        "Benzina_serv": 1.874,
+        "Benzina_self": 1.844,
+        "Gasolio_serv": 2.124,
+        "Gasolio_self": 2.094
+      },
+      "dist": 11.61
+    },
+    {
       "id": 50883,
       "bandiera": "Bogoni",
       "nome": "BOGONI ALFONSO & C. - S.A.S. DI BOGONI CARLO & C. (PRATA)",
@@ -302,26 +333,6 @@
       "dist": 19.1
     },
     {
-      "id": 40299,
-      "bandiera": "CARBURANTI PIAVE",
-      "nome": "CARBURANTI PIAVE   CIMETTA",
-      "indirizzo": "VIA CADORE MARE 10 31013,  CODOGNE' (TV) 10 31013",
-      "comune": "CODOGNÃ",
-      "prov": "TV",
-      "lat": 45.856159,
-      "lon": 12.418533,
-      "prezzi": {
-        "Benzina_serv": 1.925,
-        "Benzina_self": 1.825,
-        "Gasolio_serv": 2.195,
-        "Gasolio_self": 2.095,
-        "GPL_serv": 0.859,
-        "Gasolio speciale_serv": 2.489,
-        "Gasolio speciale_self": 2.389
-      },
-      "dist": 5.52
-    },
-    {
       "id": 7486,
       "bandiera": "AZZALINI ENERGIE",
       "nome": "AZZALINI ENERGIE ORMELLE",
@@ -335,23 +346,6 @@
         "Gasolio_self": 2.095
       },
       "dist": 9.33
-    },
-    {
-      "id": 62630,
-      "bandiera": "AZZALINI ENERGIE",
-      "nome": "Azzalini Energie Colle Umberto",
-      "indirizzo": "Via MenarÃ¨",
-      "comune": "COLLE UMBERTO",
-      "prov": "TV",
-      "lat": 45.943523,
-      "lon": 12.323323,
-      "prezzi": {
-        "Benzina_serv": 1.877,
-        "Benzina_self": 1.847,
-        "Gasolio_serv": 2.127,
-        "Gasolio_self": 2.097
-      },
-      "dist": 11.61
     },
     {
       "id": 56599,
@@ -393,6 +387,23 @@
         "Gasolio speciale_self": 2.198
       },
       "dist": 12.01
+    },
+    {
+      "id": 64111,
+      "bandiera": "Loro",
+      "nome": "LORO F.LLI SPA - CANEVA",
+      "indirizzo": "Via Vittorio Veneto 18  33070",
+      "comune": "CANEVA",
+      "prov": "PN",
+      "lat": 45.963792,
+      "lon": 12.43388,
+      "prezzi": {
+        "Benzina_serv": 1.839,
+        "Benzina_self": 1.839,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099
+      },
+      "dist": 15.1
     },
     {
       "id": 5023,
@@ -502,34 +513,36 @@
       "dist": 12.91
     },
     {
-      "id": 6487,
+      "id": 11901,
       "bandiera": "Q8",
-      "nome": "CONEGLIANO VIA LOURDES 44",
-      "indirizzo": "VIA LOURDES 44 31015",
+      "nome": "CONEGLIANO-VIALE ITALIA 277",
+      "indirizzo": "VIALE ITALIA 277 31015",
       "comune": "CONEGLIANO",
       "prov": "TV",
-      "lat": 45.895051,
-      "lon": 12.296328,
+      "lat": 45.882505,
+      "lon": 12.315375,
       "prezzi": {
-        "Benzina_self": 1.849,
+        "Benzina_self": 1.859,
         "Gasolio_self": 2.099
       },
-      "dist": 7.35
+      "dist": 5.37
     },
     {
-      "id": 23082,
-      "bandiera": "Q8",
-      "nome": "CONEGLIANO VIA XXIV MAGGIO ,192",
-      "indirizzo": "VIA XXIV MAGGIO 192 31015",
+      "id": 48343,
+      "bandiera": "Enercoop",
+      "nome": "Enercoop Conegliano",
+      "indirizzo": "VIA SAN GIUSEPPE SNC 31015",
       "comune": "CONEGLIANO",
       "prov": "TV",
-      "lat": 45.895411,
-      "lon": 12.321404,
+      "lat": 45.876318,
+      "lon": 12.313257,
       "prezzi": {
-        "Benzina_self": 1.849,
-        "Gasolio_self": 2.099
+        "Benzina_self": 1.819,
+        "Gasolio_self": 2.099,
+        "Metano_serv": 2.299,
+        "GPL_serv": 0.849
       },
-      "dist": 6.47
+      "dist": 4.89
     },
     {
       "id": 7726,
@@ -598,6 +611,28 @@
         "GPL_serv": 0.849
       },
       "dist": 9.73
+    },
+    {
+      "id": 48562,
+      "bandiera": "Q8",
+      "nome": "Stazione di servizio Simor",
+      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
+      "comune": "GIAVERA DEL MONTELLO",
+      "prov": "TV",
+      "lat": 45.791549,
+      "lon": 12.158491,
+      "prezzi": {
+        "Benzina_serv": 2.079,
+        "Benzina_self": 1.869,
+        "Gasolio_serv": 2.309,
+        "Gasolio_self": 2.099,
+        "GPL_serv": 0.859,
+        "Hi-Q Diesel_serv": 2.629,
+        "Hi-Q Diesel_self": 2.419,
+        "HiQ Perform+_serv": 2.489,
+        "HiQ Perform+_self": 2.279
+      },
+      "dist": 15.87
     },
     {
       "id": 62492,
@@ -713,8 +748,8 @@
       "lat": 45.809271,
       "lon": 12.249689,
       "prezzi": {
-        "Benzina_serv": 1.929,
-        "Benzina_self": 1.829,
+        "Benzina_serv": 1.939,
+        "Benzina_self": 1.839,
         "Gasolio_serv": 2.199,
         "Gasolio_self": 2.099,
         "GPL_serv": 0.859,
@@ -803,6 +838,25 @@
         "Gasolio speciale_self": 2.169
       },
       "dist": 14.42
+    },
+    {
+      "id": 36213,
+      "bandiera": "Sia fuel",
+      "nome": "Sia Fuel San Vendemiano",
+      "indirizzo": "Via Risorgimento 4 31020",
+      "comune": "SAN VENDEMIANO",
+      "prov": "TV",
+      "lat": 45.903518,
+      "lon": 12.328726,
+      "prezzi": {
+        "Benzina_serv": 1.855,
+        "Benzina_self": 1.855,
+        "Gasolio_serv": 2.099,
+        "Gasolio_self": 2.099,
+        "S-Diesel_serv": 2.199,
+        "S-Diesel_self": 2.199
+      },
+      "dist": 7.17
     },
     {
       "id": 60426,
@@ -916,21 +970,21 @@
       "dist": 19.36
     },
     {
-      "id": 64111,
-      "bandiera": "Loro",
-      "nome": "LORO F.LLI SPA - CANEVA",
-      "indirizzo": "Via Vittorio Veneto 18  33070",
-      "comune": "CANEVA",
-      "prov": "PN",
-      "lat": 45.963792,
-      "lon": 12.43388,
+      "id": 16587,
+      "bandiera": "Energyca",
+      "nome": "Energyca Rua di Feletto",
+      "indirizzo": "CASTELLA 7 31020",
+      "comune": "SAN PIETRO DI FELETTO",
+      "prov": "TV",
+      "lat": 45.914906,
+      "lon": 12.252873,
       "prezzi": {
-        "Benzina_serv": 1.839,
-        "Benzina_self": 1.839,
-        "Gasolio_serv": 2.109,
-        "Gasolio_self": 2.109
+        "Benzina_serv": 1.858,
+        "Benzina_self": 1.858,
+        "Gasolio_serv": 2.108,
+        "Gasolio_self": 2.108
       },
-      "dist": 15.1
+      "dist": 11.18
     },
     {
       "id": 11777,
@@ -946,6 +1000,43 @@
         "Gasolio_self": 2.109
       },
       "dist": 16.93
+    },
+    {
+      "id": 61518,
+      "bandiera": "Q8",
+      "nome": "Q8",
+      "indirizzo": "VIA POSTIOMA 27 31030",
+      "comune": "CARBONERA",
+      "prov": "TV",
+      "lat": 45.740234,
+      "lon": 12.291215,
+      "prezzi": {
+        "Benzina_serv": 2.069,
+        "Benzina_self": 1.859,
+        "Gasolio_serv": 2.319,
+        "Gasolio_self": 2.109,
+        "GPL_serv": 0.849,
+        "Hi-Q Diesel_serv": 2.599,
+        "Hi-Q Diesel_self": 2.499,
+        "HVO_serv": 2.325,
+        "HVO_self": 2.115
+      },
+      "dist": 12.11
+    },
+    {
+      "id": 11897,
+      "bandiera": "Q8",
+      "nome": "CONEGLIANO-VIA XXIV MAGGIO 42",
+      "indirizzo": "VIA XXIV MAGGIO 42 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.892082,
+      "lon": 12.311555,
+      "prezzi": {
+        "Benzina_self": 1.859,
+        "Gasolio_self": 2.109
+      },
+      "dist": 6.45
     },
     {
       "id": 47012,
@@ -1045,28 +1136,6 @@
         "Gasolio_self": 2.11
       },
       "dist": 18.08
-    },
-    {
-      "id": 61518,
-      "bandiera": "Q8",
-      "nome": "Q8",
-      "indirizzo": "VIA POSTIOMA 27 31030",
-      "comune": "CARBONERA",
-      "prov": "TV",
-      "lat": 45.740234,
-      "lon": 12.291215,
-      "prezzi": {
-        "Benzina_serv": 2.069,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.325,
-        "Gasolio_self": 2.115,
-        "GPL_serv": 0.849,
-        "Hi-Q Diesel_serv": 2.599,
-        "Hi-Q Diesel_self": 2.499,
-        "HVO_serv": 2.325,
-        "HVO_self": 2.115
-      },
-      "dist": 12.11
     },
     {
       "id": 15214,
@@ -1191,36 +1260,6 @@
       "dist": 15.72
     },
     {
-      "id": 11897,
-      "bandiera": "Q8",
-      "nome": "CONEGLIANO-VIA XXIV MAGGIO 42",
-      "indirizzo": "VIA XXIV MAGGIO 42 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.892082,
-      "lon": 12.311555,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.119
-      },
-      "dist": 6.45
-    },
-    {
-      "id": 11901,
-      "bandiera": "Q8",
-      "nome": "CONEGLIANO-VIALE ITALIA 277",
-      "indirizzo": "VIALE ITALIA 277 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.882505,
-      "lon": 12.315375,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.119
-      },
-      "dist": 5.37
-    },
-    {
       "id": 12464,
       "bandiera": "Esso",
       "nome": "M.C. S.a.s.",
@@ -1268,28 +1307,6 @@
         "Gasolio_self": 2.119
       },
       "dist": 11.55
-    },
-    {
-      "id": 48562,
-      "bandiera": "Q8",
-      "nome": "Stazione di servizio Simor",
-      "indirizzo": "248 Schiavonesca-Marosticana, Km. 70+200, lato sinistro - 31040",
-      "comune": "GIAVERA DEL MONTELLO",
-      "prov": "TV",
-      "lat": 45.791549,
-      "lon": 12.158491,
-      "prezzi": {
-        "Benzina_serv": 2.069,
-        "Benzina_self": 1.859,
-        "Gasolio_serv": 2.329,
-        "Gasolio_self": 2.119,
-        "GPL_serv": 0.859,
-        "Hi-Q Diesel_serv": 2.709,
-        "Hi-Q Diesel_self": 2.499,
-        "HiQ Perform+_serv": 2.489,
-        "HiQ Perform+_self": 2.279
-      },
-      "dist": 15.87
     },
     {
       "id": 52517,
@@ -1430,7 +1447,7 @@
       "lat": 45.78231,
       "lon": 12.411576,
       "prezzi": {
-        "Benzina_self": 1.829,
+        "Benzina_self": 1.839,
         "Gasolio_self": 2.119,
         "GPL_serv": 0.859,
         "DieselMax_serv": 2.189,
@@ -1530,21 +1547,25 @@
       "dist": 18.57
     },
     {
-      "id": 16587,
-      "bandiera": "Energyca",
-      "nome": "Energyca Rua di Feletto",
-      "indirizzo": "CASTELLA 7 31020",
-      "comune": "SAN PIETRO DI FELETTO",
+      "id": 43950,
+      "bandiera": "Costantin",
+      "nome": "COSTANTIN VAZZOLA",
+      "indirizzo": "Via Piave  14 31028",
+      "comune": "VAZZOLA",
       "prov": "TV",
-      "lat": 45.914906,
-      "lon": 12.252873,
+      "lat": 45.811813,
+      "lon": 12.348444,
       "prezzi": {
-        "Benzina_serv": 1.858,
-        "Benzina_self": 1.858,
-        "Gasolio_serv": 2.128,
-        "Gasolio_self": 2.128
+        "Benzina_serv": 1.84,
+        "Benzina_self": 1.84,
+        "Gasolio_serv": 2.12,
+        "Gasolio_self": 2.12,
+        "Benzina speciale_serv": 2.04,
+        "Benzina speciale_self": 2.04,
+        "HVO100_serv": 2.12,
+        "HVO100_self": 2.12
       },
-      "dist": 11.18
+      "dist": 3.24
     },
     {
       "id": 49064,
@@ -1905,12 +1926,12 @@
       "lat": 45.680746,
       "lon": 12.349931,
       "prezzi": {
-        "Benzina_serv": 2.07,
+        "Benzina_serv": 1.87,
         "Benzina_self": 1.87,
-        "Gasolio_serv": 2.33,
+        "Gasolio_serv": 2.13,
         "Gasolio_self": 2.13,
         "GPL_serv": 0.859,
-        "Blue Diesel_serv": 2.43,
+        "Blue Diesel_serv": 2.23,
         "Blue Diesel_self": 2.23
       },
       "dist": 17.81
@@ -2227,8 +2248,8 @@
       "lat": 46.007996,
       "lon": 12.339736,
       "prezzi": {
-        "Benzina_serv": 1.859,
-        "Benzina_self": 1.859,
+        "Benzina_serv": 1.879,
+        "Benzina_self": 1.879,
         "Gasolio_serv": 2.139,
         "Gasolio_self": 2.139
       },
@@ -2244,8 +2265,8 @@
       "lat": 45.747517,
       "lon": 12.321898,
       "prezzi": {
-        "Benzina_serv": 1.859,
-        "Benzina_self": 1.859,
+        "Benzina_serv": 1.879,
+        "Benzina_self": 1.879,
         "Gasolio_serv": 2.139,
         "Gasolio_self": 2.139
       },
@@ -2443,7 +2464,9 @@
         "Gasolio_self": 2.16,
         "GPL_serv": 0.859,
         "Benzina speciale_serv": 2.18,
-        "Benzina speciale_self": 2.08
+        "Benzina speciale_self": 2.08,
+        "HVO100_serv": 2.19,
+        "HVO100_self": 2.09
       },
       "dist": 7.32
     },
@@ -2660,7 +2683,7 @@
       "lon": 12.448554,
       "prezzi": {
         "Benzina_serv": 1.858,
-        "Gasolio_serv": 2.108
+        "Gasolio_serv": 2.098
       },
       "dist": 7.58
     },
@@ -2675,7 +2698,7 @@
       "lon": 12.537658,
       "prezzi": {
         "Benzina_serv": 1.858,
-        "Gasolio_serv": 2.108,
+        "Gasolio_serv": 2.098,
         "Metano_serv": 2.298,
         "Benzina speciale_serv": 1.998,
         "Gasolio speciale_serv": 2.198
@@ -2741,7 +2764,7 @@
       "lon": 12.165394,
       "prezzi": {
         "Benzina_serv": 1.868,
-        "Gasolio_serv": 2.138
+        "Gasolio_serv": 2.118
       },
       "dist": 15.69
     },
@@ -2922,7 +2945,7 @@
     }
   ],
   "meta": {
-    "totale": 167,
+    "totale": 168,
     "fonte": "MIMIT Osservaprezzi",
     "licenza": "IODL 2.0"
   }
