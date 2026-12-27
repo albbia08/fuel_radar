@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T15:15:35.015309+00:00",
+  "aggiornato": "2026-12-27T15:38:08.983854+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -1926,12 +1926,12 @@
       "lat": 45.680746,
       "lon": 12.349931,
       "prezzi": {
-        "Benzina_serv": 1.87,
+        "Benzina_serv": 2.07,
         "Benzina_self": 1.87,
-        "Gasolio_serv": 2.13,
+        "Gasolio_serv": 2.33,
         "Gasolio_self": 2.13,
         "GPL_serv": 0.859,
-        "Blue Diesel_serv": 2.23,
+        "Blue Diesel_serv": 2.43,
         "Blue Diesel_self": 2.23
       },
       "dist": 17.81
@@ -2231,8 +2231,8 @@
       "lat": 45.868764,
       "lon": 12.127822,
       "prezzi": {
-        "Benzina_serv": 1.858,
-        "Benzina_self": 1.858,
+        "Benzina_serv": 1.868,
+        "Benzina_self": 1.868,
         "Gasolio_serv": 2.138,
         "Gasolio_self": 2.138
       },
@@ -2625,24 +2625,6 @@
       "dist": 19.88
     },
     {
-      "id": 52224,
-      "bandiera": "Loro",
-      "nome": "Loro",
-      "indirizzo": "Via Livenza  33070",
-      "comune": "BRUGNERA",
-      "prov": "PN",
-      "lat": 45.888039,
-      "lon": 12.553085,
-      "prezzi": {
-        "Benzina_serv": 1.839,
-        "Gasolio_serv": 2.139,
-        "GPL_serv": 0.839,
-        "Benzina Energy 98 ottani_serv": 1.979,
-        "Gasolio Energy D_serv": 2.279
-      },
-      "dist": 16.52
-    },
-    {
       "id": 21403,
       "bandiera": "Api-Ip",
       "nome": "ZANIN",
@@ -2945,7 +2927,7 @@
     }
   ],
   "meta": {
-    "totale": 168,
+    "totale": 167,
     "fonte": "MIMIT Osservaprezzi",
     "licenza": "IODL 2.0"
   }
