@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-27T15:38:08.983854+00:00",
+  "aggiornato": "2026-12-28T19:25:52.503511+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -840,6 +840,21 @@
       "dist": 14.42
     },
     {
+      "id": 60311,
+      "bandiera": "Retitalia",
+      "nome": "RETITALIA 80001 - SAN VENDEMIANO",
+      "indirizzo": "Via Liberazione 153  31020",
+      "comune": "SAN VENDEMIANO",
+      "prov": "TV",
+      "lat": 45.876703,
+      "lon": 12.338917,
+      "prezzi": {
+        "Benzina_self": 1.859,
+        "Gasolio_self": 2.099
+      },
+      "dist": 4.08
+    },
+    {
       "id": 36213,
       "bandiera": "Sia fuel",
       "nome": "Sia Fuel San Vendemiano",
@@ -987,6 +1002,25 @@
       "dist": 11.18
     },
     {
+      "id": 49064,
+      "bandiera": "Energyca",
+      "nome": "michele.borin",
+      "indirizzo": "Via Cervano 59 31053",
+      "comune": "SAN PIETRO DI FELETTO",
+      "prov": "TV",
+      "lat": 45.909696,
+      "lon": 12.276129,
+      "prezzi": {
+        "Benzina_serv": 1.858,
+        "Benzina_self": 1.858,
+        "Gasolio_serv": 2.108,
+        "Gasolio_self": 2.108,
+        "Gasolio speciale_serv": 2.258,
+        "Gasolio speciale_self": 2.258
+      },
+      "dist": 9.58
+    },
+    {
       "id": 11777,
       "bandiera": "Q8",
       "nome": "SACILE-VIALE REPUBBLICA 49",
@@ -1089,21 +1123,6 @@
         "Gasolio_self": 2.109
       },
       "dist": 7.32
-    },
-    {
-      "id": 60311,
-      "bandiera": "Retitalia",
-      "nome": "RETITALIA 80001 - SAN VENDEMIANO",
-      "indirizzo": "Via Liberazione 153  31020",
-      "comune": "SAN VENDEMIANO",
-      "prov": "TV",
-      "lat": 45.876703,
-      "lon": 12.338917,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.109
-      },
-      "dist": 4.08
     },
     {
       "id": 56574,
@@ -1566,25 +1585,6 @@
         "HVO100_self": 2.12
       },
       "dist": 3.24
-    },
-    {
-      "id": 49064,
-      "bandiera": "Energyca",
-      "nome": "michele.borin",
-      "indirizzo": "Via Cervano 59 31053",
-      "comune": "SAN PIETRO DI FELETTO",
-      "prov": "TV",
-      "lat": 45.909696,
-      "lon": 12.276129,
-      "prezzi": {
-        "Benzina_serv": 1.858,
-        "Benzina_self": 1.858,
-        "Gasolio_serv": 2.128,
-        "Gasolio_self": 2.128,
-        "Gasolio speciale_serv": 2.258,
-        "Gasolio speciale_self": 2.258
-      },
-      "dist": 9.58
     },
     {
       "id": 50985,
@@ -2625,6 +2625,24 @@
       "dist": 19.88
     },
     {
+      "id": 52224,
+      "bandiera": "Loro",
+      "nome": "Loro",
+      "indirizzo": "Via Livenza  33070",
+      "comune": "BRUGNERA",
+      "prov": "PN",
+      "lat": 45.888039,
+      "lon": 12.553085,
+      "prezzi": {
+        "Benzina_serv": 1.839,
+        "Gasolio_serv": 2.139,
+        "GPL_serv": 0.839,
+        "Benzina Energy 98 ottani_serv": 1.979,
+        "Gasolio Energy D_serv": 2.279
+      },
+      "dist": 16.52
+    },
+    {
       "id": 21403,
       "bandiera": "Api-Ip",
       "nome": "ZANIN",
@@ -2927,7 +2945,7 @@
     }
   ],
   "meta": {
-    "totale": 167,
+    "totale": 168,
     "fonte": "MIMIT Osservaprezzi",
     "licenza": "IODL 2.0"
   }
