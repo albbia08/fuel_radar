@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T19:25:52.503511+00:00",
+  "aggiornato": "2026-12-29T16:46:17.683500+00:00",
   "centro": {
     "lat": 45.8409,
     "lon": 12.3507,
@@ -201,6 +201,23 @@
       "dist": 10.93
     },
     {
+      "id": 58636,
+      "bandiera": "Loro",
+      "nome": "LORO F.LLI SPA - CODOGNE'",
+      "indirizzo": "ROMA 165 31013",
+      "comune": "CODOGNÃ",
+      "prov": "TV",
+      "lat": 45.866125,
+      "lon": 12.443334,
+      "prezzi": {
+        "Benzina_serv": 1.829,
+        "Benzina_self": 1.829,
+        "Gasolio_serv": 2.089,
+        "Gasolio_self": 2.089
+      },
+      "dist": 7.7
+    },
+    {
       "id": 6487,
       "bandiera": "Q8",
       "nome": "CONEGLIANO VIA LOURDES 44",
@@ -370,6 +387,23 @@
       "dist": 15.94
     },
     {
+      "id": 10848,
+      "bandiera": "Energyca",
+      "nome": "STAZIONE DI SERVIZIO ENERGYCA",
+      "indirizzo": "VIALE VENEZIA 28 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.874102,
+      "lon": 12.281546,
+      "prezzi": {
+        "Benzina_serv": 1.848,
+        "Benzina_self": 1.848,
+        "Gasolio_serv": 2.098,
+        "Gasolio_self": 2.098
+      },
+      "dist": 6.5
+    },
+    {
       "id": 64170,
       "bandiera": "Energyca",
       "nome": "Energyca",
@@ -473,23 +507,6 @@
         "Gasolio speciale_self": 2.219
       },
       "dist": 7.54
-    },
-    {
-      "id": 58636,
-      "bandiera": "Loro",
-      "nome": "LORO F.LLI SPA - CODOGNE'",
-      "indirizzo": "ROMA 165 31013",
-      "comune": "CODOGNÃ",
-      "prov": "TV",
-      "lat": 45.866125,
-      "lon": 12.443334,
-      "prezzi": {
-        "Benzina_serv": 1.829,
-        "Benzina_self": 1.829,
-        "Gasolio_serv": 2.099,
-        "Gasolio_self": 2.099
-      },
-      "dist": 7.7
     },
     {
       "id": 39656,
@@ -684,6 +701,22 @@
       "dist": 13.93
     },
     {
+      "id": 30038,
+      "bandiera": "San Marco Petroli",
+      "nome": "BERTOLI SAS - TAP/SMP",
+      "indirizzo": "CONTI AGOSTI 56 31010",
+      "comune": "MARENO DI PIAVE",
+      "prov": "TV",
+      "lat": 45.844096,
+      "lon": 12.347737,
+      "prezzi": {
+        "Benzina_self": 1.849,
+        "Gasolio_self": 2.099,
+        "GP DIESEL_self": 2.249
+      },
+      "dist": 0.42
+    },
+    {
       "id": 6485,
       "bandiera": "Q8",
       "nome": "MOTTA DI LIVENZA S.S. 53 POSTUMIA KM 94+707",
@@ -799,8 +832,8 @@
       "lat": 45.794904,
       "lon": 12.515861,
       "prezzi": {
-        "Benzina_serv": 1.949,
-        "Benzina_self": 1.849,
+        "Benzina_serv": 1.939,
+        "Benzina_self": 1.839,
         "Gasolio_serv": 2.199,
         "Gasolio_self": 2.099,
         "GPL_serv": 0.859
@@ -1073,6 +1106,22 @@
       "dist": 6.45
     },
     {
+      "id": 12464,
+      "bandiera": "Esso",
+      "nome": "M.C. S.a.s.",
+      "indirizzo": "VIALE ITALIA 327 31015, CONEGLIANO (TV) 327 31015",
+      "comune": "CONEGLIANO",
+      "prov": "TV",
+      "lat": 45.88683,
+      "lon": 12.320259,
+      "prezzi": {
+        "Benzina_self": 1.879,
+        "Gasolio_self": 2.109,
+        "Supreme Diesel_self": 2.229
+      },
+      "dist": 5.62
+    },
+    {
       "id": 47012,
       "bandiera": "Esso",
       "nome": "ESSO CORDIGNANO",
@@ -1210,23 +1259,6 @@
       "dist": 14.11
     },
     {
-      "id": 10848,
-      "bandiera": "Energyca",
-      "nome": "STAZIONE DI SERVIZIO ENERGYCA",
-      "indirizzo": "VIALE VENEZIA 28 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.874102,
-      "lon": 12.281546,
-      "prezzi": {
-        "Benzina_serv": 1.848,
-        "Benzina_self": 1.848,
-        "Gasolio_serv": 2.118,
-        "Gasolio_self": 2.118
-      },
-      "dist": 6.5
-    },
-    {
       "id": 56060,
       "bandiera": "Energyca",
       "nome": "Energyca Francenigo",
@@ -1277,22 +1309,6 @@
         "Gasolio_self": 2.119
       },
       "dist": 15.72
-    },
-    {
-      "id": 12464,
-      "bandiera": "Esso",
-      "nome": "M.C. S.a.s.",
-      "indirizzo": "VIALE ITALIA 327 31015, CONEGLIANO (TV) 327 31015",
-      "comune": "CONEGLIANO",
-      "prov": "TV",
-      "lat": 45.88683,
-      "lon": 12.320259,
-      "prezzi": {
-        "Benzina_self": 1.879,
-        "Gasolio_self": 2.119,
-        "Supreme Diesel_self": 2.239
-      },
-      "dist": 5.62
     },
     {
       "id": 61704,
@@ -2382,22 +2398,6 @@
         "HVO100_self": 2.14
       },
       "dist": 16.19
-    },
-    {
-      "id": 30038,
-      "bandiera": "San Marco Petroli",
-      "nome": "BERTOLI SAS - TAP/SMP",
-      "indirizzo": "CONTI AGOSTI 56 31010",
-      "comune": "MARENO DI PIAVE",
-      "prov": "TV",
-      "lat": 45.844096,
-      "lon": 12.347737,
-      "prezzi": {
-        "Benzina_self": 1.859,
-        "Gasolio_self": 2.149,
-        "GP DIESEL_self": 2.249
-      },
-      "dist": 0.42
     },
     {
       "id": 35140,
